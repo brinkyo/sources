@@ -1,0 +1,25 @@
+Qt 6.11.2 et Qt for Python (PySide6) 6.11.2 livrés avec Brinkyo — sources correspondantes / corresponding source / fuentes correspondientes
+=================================================================================================================================
+
+FR — Brinkyo (DB CONSULTIA) distribue les bibliothèques Qt 6.11.2 (QtCore, QtGui, QtNetwork, QtWidgets, QtSvg, greffons de
+plates-formes, d'images, de style et de TLS) et Qt for Python (PySide6, shiboken6) 6.11.2, sous licence GNU LGPL v3, telles
+que publiées par The Qt Company (wheel PySide6_Essentials 6.11.2), sans modification par Brinkyo. Ce dossier contient le code
+source correspondant : qtbase (Core, Gui, Network, Widgets, greffons), qtsvg, qtimageformats et pyside-setup (PySide6 et
+shiboken6), tels que publiés sur download.qt.io, avec leurs empreintes SHA-256 (SHA256SUMS ; somme MD5 officielle des archives
+Qt : https://download.qt.io/archive/qt/6.11/6.11.2/submodules/md5sums.txt). Les composants tiers incorporés dans Qt et leurs licences sont
+listés dans QT_THIRD_PARTY_LICENSES.txt, livré avec Brinkyo. Remplacement des bibliothèques Qt6*.dll : procédure dans
+THIRD_PARTY_NOTICES.txt (livré avec Brinkyo). Contact : support@brinkyo.com.
+
+EN — Brinkyo (DB CONSULTIA) ships Qt 6.11.2 libraries (QtCore, QtGui, QtNetwork, QtWidgets, QtSvg, platform, image, style and
+TLS plugins) and Qt for Python (PySide6, shiboken6) 6.11.2, licensed under the GNU LGPL v3, as published by The Qt Company
+(PySide6_Essentials 6.11.2 wheel), unmodified by Brinkyo. This folder holds the corresponding source: qtbase, qtsvg,
+qtimageformats and pyside-setup, as published on download.qt.io, with SHA-256 checksums (SHA256SUMS). Third-party components
+bundled in Qt and their licenses are listed in QT_THIRD_PARTY_LICENSES.txt, shipped with Brinkyo. Replacing the Qt6*.dll
+libraries: see THIRD_PARTY_NOTICES.txt (shipped with Brinkyo). Contact: support@brinkyo.com.
+
+ES — Brinkyo (DB CONSULTIA) distribuye las bibliotecas Qt 6.11.2 (QtCore, QtGui, QtNetwork, QtWidgets, QtSvg, complementos de
+plataforma, imagen, estilo y TLS) y Qt for Python (PySide6, shiboken6) 6.11.2, con licencia GNU LGPL v3, tal como las publica
+The Qt Company (wheel PySide6_Essentials 6.11.2), sin modificaciones de Brinkyo. Esta carpeta contiene el código fuente
+correspondiente: qtbase, qtsvg, qtimageformats y pyside-setup, tal como se publican en download.qt.io, con sus sumas SHA-256
+(SHA256SUMS). Los componentes de terceros incorporados en Qt y sus licencias figuran en QT_THIRD_PARTY_LICENSES.txt, incluido
+con Brinkyo. Sustitución de las bibliotecas Qt6*.dll: véase THIRD_PARTY_NOTICES.txt (incluido con Brinkyo). Contacto: support@brinkyo.com.

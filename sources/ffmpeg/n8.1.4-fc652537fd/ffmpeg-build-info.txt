@@ -1,0 +1,40 @@
+FFMPEG - INFORMATIONS DE BUILD (correspondance source / binaire)
+================================================================
+
+Ce fichier documente EXACTEMENT le binaire FFmpeg livre avec Brinkyo, afin que le code source correspondant
+puisse etre identifie sans ambiguite, comme l'exige la LGPL v3. Remplace la version du LOT 10 (FFmpeg n8.1.2 du 09/08/2026,
+retiree : elle activait libzvbi, licence mixte) - LOT 11-B, 21/12/2026.
+
+--- Version ------------------------------------------------------------
+
+ffmpeg version n8.1.4-43-gfc652537fd-20261220 Copyright (c) 2000-2026 the FFmpeg developers
+
+--- Provenance de la build ----------------------------------------------
+
+Distributeur de la build : projet FFmpeg-Builds (BtbN), builds automatisees
+Publication              : autobuild-2026-12-20-12-53 (20/12/2026)
+Archive telechargee      : ffmpeg-n8.1.4-43-gfc652537fd-win64-lgpl-shared-8.1.zip (81 419 728 octets)
+  SHA-256                : 3fb0f39d042aa5ad724ec7b32286dc25154c1b7843fa973cc46458648cdc022f  (identique a checksums.sha256 de la publication)
+URL                      : https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-20-12-53/ffmpeg-n8.1.4-43-gfc652537fd-win64-lgpl-shared-8.1.zip
+Fichiers livres          : ffmpeg.exe et les 7 DLL (avcodec-62, avdevice-62, avfilter-11, avformat-62, avutil-60, swresample-6, swscale-9)
+
+--- Sources exactes -----------------------------------------------------
+
+FFmpeg (commit amont complet) : fc652537fd46691a7f29c9dcd2de4aaca45cec6f
+  Depot : https://github.com/FFmpeg/FFmpeg  (miroir officiel de https://git.ffmpeg.org/ffmpeg.git)
+  Archive de reference conservee : ffmpeg-n8.1.4-fc652537fd-source.tar.gz (16 986 708 octets)
+  SHA-256                        : b16bb2c2a0affb8d50051d928d151b2879312e13a81f8fa3943b48fffdfcc56c
+Recette de build (FFmpeg-Builds, dernier commit avant la publication) : 0b392d468c422feddf541738819e53fcc5a857c4 (14/12/2026)
+  Archive de reference conservee : ffmpeg-builds-recette-0b392d46.tar.gz
+  SHA-256                        : 5e8636cc19ce71e1c162d25173250302a458b9ea6d0a919836f70da569340540
+  Cette recette fixe par identifiant de commit la source de 125 composants sur 134 scripts
+  (liste : SOURCES_FFMPEG_BIBLIOTHEQUES.json).
+
+A FAIRE : heberger une copie de ces deux archives sur le serveur de telechargement de Brinkyo et la lier depuis la page de
+telechargement ; offre ecrite de sources de 3 ans pour les bibliotheques liees (texte a valider juridiquement).
+
+--- Ligne configure exacte -----------------------------------------------
+
+configuration: --prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-version3 --disable-debug --enable-shared --disable-static --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-lcms2 --enable-vulkan --enable-libshaderc --enable-libdav1d --enable-libvorbis --enable-librav1e --enable-librsvg --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --disable-avisynth --enable-chromaprint --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --disable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribb24 --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --disable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --enable-vapoursynth --disable-libvidstab --enable-libvvenc --disable-whisper --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --enable-libzimg --disable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20261220
+
+libzvbi : ABSENTE de cette build ; aucune option --enable-gpl, --enable-nonfree, --enable-libx264, --enable-libx265.

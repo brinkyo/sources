@@ -1,0 +1,2170 @@
+[
+ {
+  "lib": "amf",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "amf-57ee0cfb0e1a.tar.gz",
+    "depot": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+    "commit": "57ee0cfb0e1a08d9041f77435653794c1b012be0",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 624014365,
+    "sha256": "8f1d7579ec47a80397253185011ad0a34705e19cd1bf159c6b2d70063678d9cc",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "chromaprint",
+  "licence_declaree": "LGPL-2.1+ (MIT pour une partie)",
+  "archives": [
+   {
+    "archive": "chromaprint-3b38c100022b.tar.gz",
+    "depot": "https://github.com/acoustid/chromaprint.git",
+    "commit": "3b38c100022bdfb49be7797c4828a476f1621d55",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.md"
+    ],
+    "octets": 1586164,
+    "sha256": "290da093f7b371943035d8139fd6611e215c08dc440d2c181ca0a113812697d4",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "ffnvcodec",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "ffnvcodec-f2053071ea93.tar.gz",
+    "depot": "https://github.com/FFmpeg/nv-codec-headers.git",
+    "commit": "f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [],
+    "octets": 87913,
+    "sha256": "ffc0b3ef9631557282f918e9c8a83cb92ec7ca6eea42cc4d5f97e297b69d7761",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok — aucun fichier de licence à la racine (voir en-têtes des sources)"
+ },
+ {
+  "lib": "fontconfig",
+  "licence_declaree": "MIT-like",
+  "archives": [
+   {
+    "archive": "fontconfig-bb21be622280.tar.gz",
+    "depot": "https://gitlab.freedesktop.org/fontconfig/fontconfig.git",
+    "commit": "bb21be622280981392c0335fc22202fbba46d247",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 678470,
+    "sha256": "4a8d3f498aa5637378d94f078cebd022d91ef113605edb97766dac5f2124105f",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "gmp",
+  "licence_declaree": "LGPL-3.0+ ou GPL-2.0+ (double licence : LGPL-3.0 retenue)",
+  "archives": [
+   {
+    "archive": "gmp-f9095918ead8.tar.gz",
+    "depot": "https://github.com/BtbN/gmplib.git",
+    "commit": "f9095918ead819c0a2340232891b5acac24b8085",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING.LESSERv3"
+    ],
+    "octets": 2548843,
+    "sha256": "4c26c3d02778ac21eb1bb6812779defce151ef9be73104476eca5809c4794809",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "iconv",
+  "licence_declaree": "domaine public (win-iconv)",
+  "archives": [
+   {
+    "archive": "iconv-baaba39736e3.tar.gz",
+    "depot": "https://git.savannah.gnu.org/git/libiconv.git",
+    "commit": "baaba39736e3b498e1597bf0e5e899b1f753fb01",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "COPYING.LIB"
+    ],
+    "octets": 4683063,
+    "sha256": "0a1e6c2c85075ef0ac3f4b85fa1ba4a59f40db9344d9cbd37e5d4a49a5af85c1",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "lcms2",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "lcms2-ed288c301bd8.tar.gz",
+    "depot": "https://github.com/mm2/Little-CMS.git",
+    "commit": "ed288c301bd85eaabcb9e1ae0f73540c5f129e1e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 5472666,
+    "sha256": "acfec072d6be37c20cd464f93c961a2bda80741c93f41a1b9c5317cd07a6dfe9",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libaom",
+  "licence_declaree": "BSD-2-Clause + AOM Patent License",
+  "archives": [
+   {
+    "archive": "libaom-aac27b8f291e.tar.gz",
+    "depot": "https://aomedia.googlesource.com/aom",
+    "commit": "aac27b8f291ed449fac576bcce0ad0ca189be851",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "PATENTS"
+    ],
+    "octets": 6826186,
+    "sha256": "3028706ab99b35d5a5545ea3f3dad9d62f573960be9ca521b0d1a170b5aaf5fa",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libaribb24",
+  "licence_declaree": "LGPL-3.0",
+  "archives": [
+   {
+    "archive": "libaribb24-5e9be272f96e.tar.gz",
+    "depot": "https://github.com/nkoriyama/aribb24.git",
+    "commit": "5e9be272f96e00f15a2f3c5f8ba7e124862aec38",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 47402,
+    "sha256": "79b6412db71f1cb1b76ceb7a7f172c8a6a07d7708d4ceb56ed613949f63a057b",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libaribcaption",
+  "licence_declaree": "MIT (a verifier)",
+  "archives": [
+   {
+    "archive": "libaribcaption-d59c9d640364.tar.gz",
+    "depot": "https://github.com/xqq/libaribcaption.git",
+    "commit": "d59c9d6403645dd7e8098b02b887a6723b15259b",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 256643,
+    "sha256": "8af8c7b48a1cb0a2b957f867eb02a1df14f7c86e2f8dd09a1ee425df912c1836",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libass",
+  "licence_declaree": "ISC",
+  "archives": [
+   {
+    "archive": "libass-21b5a54fceff.tar.gz",
+    "depot": "https://github.com/libass/libass.git",
+    "commit": "21b5a54fceff49c126c201d4b51c6445287a5072",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 352126,
+    "sha256": "9f251175d723a6523ba025a0ace7f95b6e4495ce30fc34038d3324369c8643e7",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libbluray",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libbluray-4613535451af.tar.gz",
+    "depot": "https://code.videolan.org/videolan/libbluray.git",
+    "commit": "4613535451af402c6d72665e8cd88be1b29c9158",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 617903,
+    "sha256": "68ff7c8f673591718ef000d54a29c9be1d014b84a29136a75bf313c49381791c",
+    "sous_module": false
+   },
+   {
+    "archive": "libbluray-4613535451af--contrib_libudfread-139a2194525f.tar.gz",
+    "depot": "https://code.videolan.org/videolan/libudfread.git",
+    "commit": "139a2194525f2745b98a98e4d8fa627d07440176",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 33085,
+    "sha256": "56d8fb506f4910a2512aa41d24da7f1d8eb4cd70ab997fbb4b99796695883d44",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libdav1d",
+  "licence_declaree": "BSD-2-Clause",
+  "archives": [
+   {
+    "archive": "libdav1d-6c7bee685677.tar.gz",
+    "depot": "https://code.videolan.org/videolan/dav1d.git",
+    "commit": "6c7bee685677fd997a431302be4fea8ea4017606",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 1767214,
+    "sha256": "4f78f6ca112d979e6f21b017cd82b41b720ecfd52e7e8c01336e923de417df88",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libfreetype",
+  "licence_declaree": "FreeType License (BSD-like) ou GPL-2.0 : FTL retenue",
+  "archives": [
+   {
+    "archive": "libfreetype-dbb00e529e69.tar.gz",
+    "depot": "https://gitlab.freedesktop.org/freetype/freetype.git",
+    "commit": "dbb00e529e69a2be629a9ef98498e4f9b188aab1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.TXT"
+    ],
+    "octets": 2593799,
+    "sha256": "7fcce55cb0b3fe31b7223e6d75fd0f1973e058049ef21aebfe95ddbdeeea9c3e",
+    "sous_module": false
+   },
+   {
+    "archive": "libfreetype-dbb00e529e69--subprojects_dlg-395ccad2c1e0.tar.gz",
+    "depot": "https://github.com/nyorain/dlg.git",
+    "commit": "395ccad2c1e0daae535c4d20bb0a3f2424648e17",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 837660,
+    "sha256": "8aa38e9e240f9097adc138776bce065a002b9858064379ea91beef2cfdcfc3f8",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libfribidi",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libfribidi-15393e4937aa.tar.gz",
+    "depot": "https://github.com/fribidi/fribidi.git",
+    "commit": "15393e4937aa95bcf865d92143735746aeb654fa",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 2156022,
+    "sha256": "4211ab475dec141b1cda099de995b9d72cbd6e8545ae4d281217621cd4d965a2",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libgme",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libgme-8238afd9503a.tar.gz",
+    "depot": "https://github.com/libgme/game-music-emu.git",
+    "commit": "8238afd9503a59ffcec0e2685584d5ce819ad7c6",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "license.gpl2.txt",
+     "license.txt"
+    ],
+    "octets": 350855,
+    "sha256": "0b390d1f323a1df9432f8b70b915d085f66575d6e64bde708ea1ec945fb0d12b",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libharfbuzz",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "libharfbuzz-8f1a4e0634a3.tar.gz",
+    "depot": "https://github.com/harfbuzz/harfbuzz.git",
+    "commit": "8f1a4e0634a35182e5dd04401edcf57acf5eb12e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 39299469,
+    "sha256": "874392d9ad506f3d587a9cfc8d02583bf2ac3059f7631ef0819c5f722c2da38d",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libjxl",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libjxl-a14f4e0ff32c.tar.gz",
+    "depot": "https://github.com/libjxl/libjxl.git",
+    "commit": "a14f4e0ff32c07cbd19eae144c850e8bbfee2261",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "PATENTS"
+    ],
+    "octets": 1735475,
+    "sha256": "6cfedfd2a72a74ba83466024fab46d5a7e896d83956a252896c9335b3895730f",
+    "sous_module": false
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_brotli-db24a98aed38.tar.gz",
+    "depot": "https://github.com/google/brotli",
+    "commit": "db24a98aed38a16de78cc05ca15cdd8dc2a0d92d",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 642345,
+    "sha256": "de9641ea2af6fe2c6f720c5d7fbf4374617115ee2de88a675ce36177cd9463fc",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_lcms-517634763578.tar.gz",
+    "depot": "https://github.com/mm2/Little-CMS",
+    "commit": "5176347635785e53ee5cee92328f76fda766ecc6",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 5253531,
+    "sha256": "9dfcd59cb13482c12d3f922a5ef4014a0aa33944164438664ef5fe1fcf9a17a0",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_googletest-6910c9d91658.tar.gz",
+    "depot": "https://github.com/google/googletest",
+    "commit": "6910c9d9165801d8827d628cb72eb7ea9dd538c5",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 877169,
+    "sha256": "d5aa1a8a3991029997971c00535b4d4512d6aa94de7b7d4d63060ff3f770d44c",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_sjpeg-dd4d9857c58a.tar.gz",
+    "depot": "https://github.com/webmproject/sjpeg.git",
+    "commit": "dd4d9857c58a25713711a46d37385ad23ca2177e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 2500654,
+    "sha256": "9e0a878a284c83f92c6c8e27acfacee2b80f6c337e2585a0a36e4a08439b36d0",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_skcms-96d9171c94b9.tar.gz",
+    "depot": "https://github.com/google/skcms",
+    "commit": "96d9171c94b937a1b5f0293de7309ac16311b722",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 10045202,
+    "sha256": "506abcd51232cb7b60bd7a3832a2c579a7f8f9329fd763907f45469af381fffd",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_highway-457c891775a7.tar.gz",
+    "depot": "https://github.com/google/highway",
+    "commit": "457c891775a7397bdb0376bb1031e6e027af1c48",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "LICENSE-BSD3"
+    ],
+    "octets": 2234154,
+    "sha256": "71b05f2a71e29afb3a68c1099f33a82e274b60babf6dbecfe1a7f5b42c3baf0c",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_libpng-872555f4ba91.tar.gz",
+    "depot": "https://github.com/pnggroup/libpng.git",
+    "commit": "872555f4ba910252783af1507f9e7fe1653be252",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1571186,
+    "sha256": "d742d3720d27ee2d8155862ec974577b31733a82eb4c9511c1b85102d44ea0a3",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_zlib-51b7f2abdade.tar.gz",
+    "depot": "https://github.com/madler/zlib.git",
+    "commit": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1569447,
+    "sha256": "c92a8429a3d280b4222d62e8fcd97fc4132c7fdba7cd0f1f4118e97eb16f14aa",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--testdata-73695d303670.tar.gz",
+    "depot": "https://github.com/libjxl/testdata",
+    "commit": "73695d303670c90e4d506ea89d9901b081385089",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "PATENTS"
+    ],
+    "octets": 69366567,
+    "sha256": "5f639520358ef5b9b2a0c4c964b58c16a91506014dbe8c84c34044b84237dd1a",
+    "sous_module": true
+   },
+   {
+    "archive": "libjxl-a14f4e0ff32c--third_party_libjpeg-turbo-8ecba3647edb.tar.gz",
+    "depot": "https://github.com/libjpeg-turbo/libjpeg-turbo.git",
+    "commit": "8ecba3647edb6dd940463fedf38ca33a8e2a73d1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.md"
+    ],
+    "octets": 2260320,
+    "sha256": "99eca0742227b783c37e59db5e80f73d9f3e3fd73371414aa9be8908626d6ea4",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libkvazaar",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libkvazaar-96aa3ed05a9a.tar.gz",
+    "depot": "https://github.com/ultravideo/kvazaar.git",
+    "commit": "96aa3ed05a9a86b422d307b8618c91d12919bc73",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "LICENSE.EXT.greatest"
+    ],
+    "octets": 833225,
+    "sha256": "78c8299fa739da827f7c1ba7f050bb65a0a4a583a3e80fe63d1e53f12faf453d",
+    "sous_module": false
+   },
+   {
+    "archive": "libkvazaar-96aa3ed05a9a--greatest-60e25ce7658c.tar.gz",
+    "depot": "https://github.com/ultravideo/greatest.git",
+    "commit": "60e25ce7658ced49f03b52ac14c553cf6ea33de4",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [],
+    "octets": 12079,
+    "sha256": "6df622c1be8daa10c8907d78e53c2176becad8ea1ec71df798336c3482dc0375",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "liblcevc-dec",
+  "licence_declaree": "BSD-3-Clause-Clear + brevets V-Nova (a verifier)",
+  "archives": [
+   {
+    "archive": "liblcevc-dec-e295d8438ba5.tar.gz",
+    "depot": "https://github.com/v-novaltd/LCEVCdec.git",
+    "commit": "e295d8438ba554bc541fb269baa9cbd567b626a8",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "LICENSE.md"
+    ],
+    "octets": 2489869,
+    "sha256": "87f6f047b2b799d3000e512c4f29986b83cc55273df550575233d11e28052975",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libmp3lame",
+  "licence_declaree": "LGPL-2.0+",
+  "archives": [
+   {
+    "archive": "libmp3lame-7153.tar.gz",
+    "depot": "https://svn.code.sf.net/p/lame/svn/trunk/lame",
+    "revision_svn": "7153",
+    "commit_verifie": true,
+    "methode": "webdav !svn/bc",
+    "licences": [
+     "COPYING",
+     "LICENSE"
+    ],
+    "fichiers": 481,
+    "octets": 2300877,
+    "sha256": "0962265a94edaad594b40008ad0e3926ebd1936dc1aaf2139d3c20898f655ed8",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopenh264",
+  "licence_declaree": "BSD-2-Clause (brevets H.264 : licence binaire Cisco hors de cette build)",
+  "archives": [
+   {
+    "archive": "libopenh264-1bca62311e44.tar.gz",
+    "depot": "https://github.com/cisco/openh264.git",
+    "commit": "1bca62311e447fd9c39fc93de2c4b96cd5ce971c",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 60316990,
+    "sha256": "08fb310e9c2f2a35f015db45eba0155efb30ce07538e9c5f08a9031399a9e892",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopenjpeg",
+  "licence_declaree": "BSD-2-Clause",
+  "archives": [
+   {
+    "archive": "libopenjpeg-8314119b067c.tar.gz",
+    "depot": "https://github.com/uclouvain/openjpeg.git",
+    "commit": "8314119b067c0fc77834731168daaebd379fdb12",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 2160903,
+    "sha256": "03ac0d8dda5a57b0f58868fda5c66ca4e1b9e9445aa63bb481b5ec8bfb79880f",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopenmpt",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libopenmpt-ad7ba02b3fd1.tar.gz",
+    "depot": "https://github.com/OpenMPT/openmpt.git",
+    "commit": "ad7ba02b3fd1212e65cca02c41476af4368491ce",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 31866746,
+    "sha256": "af656dc6d82008b6c5ea9fb2f124f48146fe65e9384dcd8a1dfb6a29edebb783",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopus",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libopus-f1afc4222aff.tar.gz",
+    "depot": "https://github.com/xiph/opus.git",
+    "commit": "f1afc4222aff7c5456d27581ec618ae64158fbe1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "LICENSE_PLEASE_READ.txt"
+    ],
+    "octets": 4961425,
+    "sha256": "1f75f3afacffaeb5fa9021667d655cd08b65ea931bc1418f93c66d7bbf039701",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libplacebo",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libplacebo-e608e5b799b6.tar.gz",
+    "depot": "https://code.videolan.org/videolan/libplacebo.git",
+    "commit": "e608e5b799b6515af2689fddbbed66ffae7b724c",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1015752,
+    "sha256": "92bc308c02e6456f8270d65dd83f08f82490314bcf109a69e614f17fa6799d4c",
+    "sous_module": false
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--demos_3rdparty_nuklear-242f35efa067.tar.gz",
+    "depot": "https://github.com/Immediate-Mode-UI/Nuklear.git",
+    "commit": "242f35efa067a46c595645eeda7b1771ea1f83b1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 2343156,
+    "sha256": "b4437a1a43a078ae2486108a4a31833d5e55108ed7854ee4ee2f4661b279b280",
+    "sous_module": true
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--3rdparty_glad-73db193f853e.tar.gz",
+    "depot": "https://github.com/Dav1dde/glad",
+    "commit": "73db193f853e2ee079bf3ca8a64aa2eaf6459043",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 646004,
+    "sha256": "b01f70fbc2c2f77aeaa4adf15cfc5bbcadcbdf56d6c4002b8003be3afe5159fa",
+    "sous_module": true
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--3rdparty_jinja-15206881c006.tar.gz",
+    "depot": "https://github.com/pallets/jinja",
+    "commit": "15206881c006c79667fe5154fe80c01c65410679",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 275049,
+    "sha256": "12dbe7e966a7cb239df0a3f90ea290921e8960498b57d9da6e5ba301a0353922",
+    "sous_module": true
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--3rdparty_markupsafe-297fc8e356e6.tar.gz",
+    "depot": "https://github.com/pallets/markupsafe",
+    "commit": "297fc8e356e6836a62087949245d09a28e9f1b13",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 83681,
+    "sha256": "e1907fd65a26601c9a371bcee6ffd9181d8f24609a5ae8d43c126468365755fa",
+    "sous_module": true
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--3rdparty_Vulkan-Headers-74d8a6cb930c.tar.gz",
+    "depot": "https://github.com/KhronosGroup/Vulkan-Headers",
+    "commit": "74d8a6cb930c68ef617b202c3ff3c59d919e086b",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.md"
+    ],
+    "octets": 3040269,
+    "sha256": "3635546751d988f9f259c8701a9e3cbcb14dd86d62917ed27fc25f95a27f5c76",
+    "sous_module": true
+   },
+   {
+    "archive": "libplacebo-e608e5b799b6--3rdparty_fast_float-97b54ca9e75f.tar.gz",
+    "depot": "https://github.com/fastfloat/fast_float.git",
+    "commit": "97b54ca9e75f5303507699d27c6b4f4efe4641a1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE-APACHE",
+     "LICENSE-BOOST",
+     "LICENSE-MIT"
+    ],
+    "octets": 120100,
+    "sha256": "97a646f2b19abfad8e89cc10858ad49c1385bcf7a21391f7a520f070444c8078",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "librav1e",
+  "licence_declaree": "BSD-2-Clause + Patent",
+  "archives": [
+   {
+    "archive": "librav1e-31435de9d76f.tar.gz",
+    "depot": "https://github.com/xiph/rav1e.git",
+    "commit": "31435de9d76fddd38f6dcc31d4014574cebb2092",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "PATENTS",
+     "license_template.txt"
+    ],
+    "octets": 3043316,
+    "sha256": "753dc118539137cfbe630a389889ca23fd14e664010eca8bd9822c47fef61d15",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "librist",
+  "licence_declaree": "BSD-2-Clause (a verifier)",
+  "archives": [
+   {
+    "archive": "librist-a911bee8904d.tar.gz",
+    "depot": "https://code.videolan.org/rist/librist.git",
+    "commit": "a911bee8904d88beb1ccd3349ff9a3de1cadc1a6",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 3512667,
+    "sha256": "cc053c36244995d294a4e75679b36fb2d68b55dbe674c6c44387ad78dd2d5c4a",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "librsvg",
+  "licence_declaree": "LGPL-2.1+ (composants Rust MIT / Apache-2.0 lies statiquement)",
+  "archives": [
+   {
+    "archive": "librsvg-a6ab2529560d.tar.gz",
+    "depot": "https://github.com/GNOME/librsvg.git",
+    "commit": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING.LIB"
+    ],
+    "octets": 7880499,
+    "sha256": "04f1babbcffc4695827c1f6cfcd7d2e86a3da15c115ea28995a0ceb418759dce",
+    "sous_module": false
+   },
+   {
+    "archive": "librsvg-a6ab2529560d--librsvg-rebind_gir-88f37d4165a8.tar.gz",
+    "depot": "https://github.com/gtk-rs/gir.git",
+    "commit": "88f37d4165a8ec4a85c219bb3de247f285594b67",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 215087,
+    "sha256": "c27f067f1e39342ddbf533d9144198177b6c3f90e1b2ede819910643e33ea52a",
+    "sous_module": true
+   },
+   {
+    "archive": "librsvg-a6ab2529560d--librsvg-rebind_gir-files-6cef10cd64df.tar.gz",
+    "depot": "https://github.com/gtk-rs/gir-files.git",
+    "commit": "6cef10cd64dfe5839e6693676852479fe7c9aac8",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [],
+    "octets": 3471478,
+    "sha256": "19ac7237b6502c072a98a5765cdd67cc3e3f146dd0ed8c428cdf9a8898013ece",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libshaderc",
+  "licence_declaree": "Apache-2.0",
+  "archives": [
+   {
+    "archive": "libshaderc-05814952134d.tar.gz",
+    "depot": "https://github.com/google/shaderc.git",
+    "commit": "05814952134d09f8b54ae925afe578fc341cf6c1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "license-checker.cfg"
+    ],
+    "octets": 240195,
+    "sha256": "ccb90d4b14a1d16fc265f1d01e2d6ab104942af6a5f00392af2b34f48e9c975f",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libsnappy",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libsnappy-946606459314.tar.gz",
+    "depot": "https://github.com/google/snappy.git",
+    "commit": "946606459314e55d029c85f9a8c46f8809467f0f",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "COPYING.notestdata"
+    ],
+    "octets": 1113086,
+    "sha256": "36a35a44e32e2097b447df6c5e2a1cb799c86600cb5f0e9ffd684b4b81a5a8bb",
+    "sous_module": false
+   },
+   {
+    "archive": "libsnappy-946606459314--third_party_benchmark-b20cea674170.tar.gz",
+    "depot": "https://github.com/google/benchmark.git",
+    "commit": "b20cea674170b2ba45da0dfaf03953cdea473d0d",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 263746,
+    "sha256": "ab54e941a256a5025b3f13bbcc921dbe9d92480c002c3bffe7b7912dc1560690",
+    "sous_module": true
+   },
+   {
+    "archive": "libsnappy-946606459314--third_party_googletest-b796f7d44681.tar.gz",
+    "depot": "https://github.com/google/googletest.git",
+    "commit": "b796f7d44681514f58a683a3a71ff17c94edb0c1",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 863834,
+    "sha256": "7363d8f28c3ab30b254b2a79242e731a199ed204c657de1b9ba283ac24e69b83",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libsoxr",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libsoxr-945b592b7047.tar.gz",
+    "depot": "https://git.code.sf.net/p/soxr/code",
+    "commit": "945b592b70470e29f917f4de89b4281fbbd540c0",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING.LGPL",
+     "LICENCE"
+    ],
+    "octets": 144546,
+    "sha256": "679380918dd569f7d7ae62c75b18eb71b6c5783bc1b9cc273a7efd4b0702c87b",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libsrt",
+  "licence_declaree": "MPL-2.0",
+  "archives": [
+   {
+    "archive": "libsrt-23af65f7dafb.tar.gz",
+    "depot": "https://github.com/Haivision/srt.git",
+    "commit": "23af65f7dafb0f65b80312b859f80aeece557924",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1828431,
+    "sha256": "e578436d62e451cf7da26c70fb7fff56387e34a01052fcc6a54666d15d776232",
+    "sous_module": false
+   },
+   {
+    "archive": "libsrt-23af65f7dafb--submodules_abi-compliance-checker-7c175c45a8ba.tar.gz",
+    "depot": "https://github.com/lvc/abi-compliance-checker.git",
+    "commit": "7c175c45a8ba9ac41b8e47d8ebbab557b623b18e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 229247,
+    "sha256": "3990db04694aa15406eb94a07f56caa10ccc076e505c8ad54904d63d23fc4ea4",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libssh",
+  "licence_declaree": "LGPL-2.1",
+  "archives": [
+   {
+    "archive": "libssh-5138d46fd3b8.tar.gz",
+    "depot": "https://gitlab.com/libssh/libssh-mirror.git",
+    "commit": "5138d46fd3b844d525b05938bf55a6d0d924c8d2",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 1226741,
+    "sha256": "891cff2f44307f84229c0554e50ff5e7c8b64e3c6cebeed1d36ccd7a99e745df",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libsvtav1",
+  "licence_declaree": "BSD-3-Clause-Clear + AOM Patent License",
+  "archives": [
+   {
+    "archive": "libsvtav1-5fdf6b2f373b.tar.gz",
+    "depot": "https://github.com/AOMediaCodec/SVT-AV1.git",
+    "commit": "5fdf6b2f373bd96256bb6b45f892077b1b4431d9",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE-BSD2.md",
+     "LICENSE.md",
+     "PATENTS.md"
+    ],
+    "octets": 11284581,
+    "sha256": "ac1235196c70d688f35e1035f49131e6c96321e9765c207c63a53b5d8061b81d",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libtheora",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libtheora-28fd5ec77f0a.tar.gz",
+    "depot": "https://github.com/xiph/theora.git",
+    "commit": "28fd5ec77f0ad0e07a371cef1047828116f6bd8a",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "LICENSE"
+    ],
+    "octets": 1219474,
+    "sha256": "2086561dfd29c44799bb6706440ad6580edf55869546715ac685ff4bd04089fd",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libtwolame",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libtwolame-6fced852d4d5.tar.gz",
+    "depot": "https://github.com/njh/twolame.git",
+    "commit": "6fced852d4d5cfad58cf9dbe3ea619b08e87d398",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 431066,
+    "sha256": "f93f5bd18d6582ba3231828333f63a57f18b41c45abd51459c3061fb05804fa2",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libuavs3d",
+  "licence_declaree": "BSD-2-Clause",
+  "archives": [
+   {
+    "archive": "libuavs3d-0e20d2c29185.tar.gz",
+    "depot": "https://github.com/uavs3/uavs3d.git",
+    "commit": "0e20d2c291853f196c68922a264bcd8471d75b68",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 624068,
+    "sha256": "c1ebcb5c5eca5385113f48e5078ddd3ed07a3756872375ca8d37d732b6e53d49",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libvmaf",
+  "licence_declaree": "BSD-2-Clause + Patent",
+  "archives": [
+   {
+    "archive": "libvmaf-cf677baaa039.tar.gz",
+    "depot": "https://github.com/Netflix/vmaf.git",
+    "commit": "cf677baaa039723876fff8c2677164f25102e684",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 18679090,
+    "sha256": "5dce2de1ae855e5aaa58a3242d21de7c345c6071d40d6e0c6337cc38f7e0b11e",
+    "sous_module": false
+   },
+   {
+    "archive": "libvmaf-cf677baaa039--libvmaf_subprojects_pthread-win32-06e7608bfe92.tar.gz",
+    "depot": "https://github.com/GerHobbelt/pthread-win32",
+    "commit": "06e7608bfe926d2bd7176c0b02be0c98f40cced4",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [],
+    "octets": 617082,
+    "sha256": "67539bb3fcff856c7c26fb1abd40a562c6226ee85a3694369715b244b79014ec",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libvorbis",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libvorbis-1b75110b5a27.tar.gz",
+    "depot": "https://github.com/xiph/vorbis.git",
+    "commit": "1b75110b5a2754ba1931d82dd83cb822b266a21d",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 1237996,
+    "sha256": "e238e61c21a6d82f376f812df60e8a11e313deeade95a0c157edeeb0d0e31584",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libvpl",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "libvpl-412c5cffe302.tar.gz",
+    "depot": "https://github.com/intel/libvpl.git",
+    "commit": "412c5cffe3022d5ebb8a955c3b30afe7bd2e3929",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 12971355,
+    "sha256": "96e22985f7db07280940ef662eb3094d2cbc6213dbe733ae45afafebc4bf1e36",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libvpx",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libvpx-7e000a41a772.tar.gz",
+    "depot": "https://chromium.googlesource.com/webm/libvpx",
+    "commit": "7e000a41a7727d5b9477dbbe5727431560d6a16c",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "PATENTS"
+    ],
+    "octets": 5721133,
+    "sha256": "e6fddc0262e221673414c7101c65154f3fa23f22c627c430889530cde296e07b",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libvvenc",
+  "licence_declaree": "BSD-3-Clause-Clear + patent",
+  "archives": [
+   {
+    "archive": "libvvenc-7804c92e1339.tar.gz",
+    "depot": "https://github.com/fraunhoferhhi/vvenc.git",
+    "commit": "7804c92e133983e5d81c88d0ae642201d73ee457",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 2733197,
+    "sha256": "2824129cab85dafcc2f5e8d47d9148aab0b9f550f33c8d2ca9ba51d0d82cf4e5",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libwebp",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libwebp-67b8354c37d2.tar.gz",
+    "depot": "https://chromium.googlesource.com/webm/libwebp",
+    "commit": "67b8354c37d21f36d6d5cdd027ca0bcf94d3243d",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "PATENTS"
+    ],
+    "octets": 3902807,
+    "sha256": "abade556b4bd1e5326c580430a7a54beab5752e54fdef2c1093d1e5f52861304",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libxml2",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "libxml2-21c8223ac091.tar.gz",
+    "depot": "https://github.com/GNOME/libxml2.git",
+    "commit": "21c8223ac091b81d5914c52eb20b1b063e29cb92",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "Copyright"
+    ],
+    "octets": 2957407,
+    "sha256": "4e911e71e11ead641da94e1db0d1fde81c2504aeb1b1123ac0961140648b3a46",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libzimg",
+  "licence_declaree": "WTFPL-2.0",
+  "archives": [
+   {
+    "archive": "libzimg-67e0603271c0.tar.gz",
+    "depot": "https://github.com/sekrit-twc/zimg.git",
+    "commit": "67e0603271c080e22c8429856dd4a8a56587e61e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 294524,
+    "sha256": "5b3afb436ed67044005db58234e91c742752926d9694dc3ec93e553ea1546edb",
+    "sous_module": false
+   },
+   {
+    "archive": "libzimg-67e0603271c0--test_extra_googletest-6910c9d91658.tar.gz",
+    "depot": "https://github.com/google/googletest.git",
+    "commit": "6910c9d9165801d8827d628cb72eb7ea9dd538c5",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 877142,
+    "sha256": "4c6d582101253d2e27fab91fe23acd8d6c0cdf83c193db03615c24af94fd1f2e",
+    "sous_module": true
+   },
+   {
+    "archive": "libzimg-67e0603271c0--graphengine-cb5b2ce13384.tar.gz",
+    "depot": "https://github.com/sekrit-twc/graphengine.git",
+    "commit": "cb5b2ce13384ec2491f0c37256ea210034799f69",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 59799,
+    "sha256": "a48659af00a4ad3adbc4e63bd4571267d90ab65c0e5f2a33e3820c4fc2495364",
+    "sous_module": true
+   },
+   {
+    "archive": "libzimg-67e0603271c0--graphengine-cb5b2ce13384--test_googletest-e2239ee6043f.tar.gz",
+    "depot": "https://github.com/google/googletest.git",
+    "commit": "e2239ee6043f73722e7aa812a459f54a28552929",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 887257,
+    "sha256": "c79870787b80a68e115e133bb0e9a0f7b21f5cb8e3f6536bc5df8f8f3d73b6e5",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libzmq",
+  "licence_declaree": "LGPL-3.0 + exception statique",
+  "archives": [
+   {
+    "archive": "libzmq-46493370217a.tar.gz",
+    "depot": "https://github.com/zeromq/libzmq.git",
+    "commit": "46493370217ac135246617fa2f6ac819d8b61bfc",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 871843,
+    "sha256": "dc859a87103e32f4d24bec32d5797b36fb6cb2cf45e8179e1562f3bbd95f57a1",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "lv2",
+  "licence_declaree": "ISC",
+  "archives": [
+   {
+    "archive": "lv2-3c57dae600a5.tar.gz",
+    "depot": "https://github.com/lv2/lv2.git",
+    "commit": "3c57dae600a5ad8d05acd53ee3490f7d91cb7be6",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 253832,
+    "sha256": "c7c5f222d5c7a562f2298bd5217f5fbee95c7d6b1a16b8818af9558feed06000",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "openal",
+  "licence_declaree": "LGPL-2.0+",
+  "archives": [
+   {
+    "archive": "openal-0609c8df5848.tar.gz",
+    "depot": "https://github.com/kcat/openal-soft.git",
+    "commit": "0609c8df5848040a13d67d790ac65ed95fad265f",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "LICENSE-pffft",
+     "LICENSE.Apache-2.0.txt",
+     "LICENSE.BSD-3-Clause.txt"
+    ],
+    "octets": 1616725,
+    "sha256": "c66b7e4492cb2683191c2c627af60bd943873a6291f6946f1263e14ac76b6568",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "opencl",
+  "licence_declaree": "Khronos (Apache-2.0)",
+  "archives": [
+   {
+    "archive": "opencl-82f60316cc14.tar.gz",
+    "depot": "https://github.com/KhronosGroup/OpenCL-Headers.git",
+    "commit": "82f60316cc142e7b21dc1d8983b26de18858fbd9",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 89669,
+    "sha256": "b176f9cc3d743026229b2a354f1d9707decd482babf6303638bdc41d6520ec5a",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "schannel",
+  "licence_declaree": "systeme Windows",
+  "archives": [],
+  "etat": "système Windows : aucune source"
+ },
+ {
+  "lib": "vulkan",
+  "licence_declaree": "Apache-2.0 / MIT",
+  "archives": [
+   {
+    "archive": "vulkan-65b3936528cd.tar.gz",
+    "depot": "https://github.com/BtbN/Vulkan-Shim-Loader.git",
+    "commit": "65b3936528cd92eb4ea3de485d03f858a3850484",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 3656,
+    "sha256": "adce7c6acb41907b3f1d4f9c9fa20f80334e316bd442a484e741afde42b231e3",
+    "sous_module": false
+   },
+   {
+    "archive": "vulkan-65b3936528cd--Vulkan-Headers-b5c8f996196b.tar.gz",
+    "depot": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+    "commit": "b5c8f996196ba4aa6d8f97e52b5d3b6e70f7e4e2",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.md"
+    ],
+    "octets": 3068918,
+    "sha256": "fcd53c5192c8672fc5472138ffecc1db66c223424a1e35cf61095bb1e01649ae",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "zlib",
+  "licence_declaree": "zlib",
+  "archives": [
+   {
+    "archive": "zlib-99623ef70973.tar.gz",
+    "depot": "https://github.com/madler/zlib.git",
+    "commit": "99623ef7097352da7993ba614161fd6a311e046e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1565005,
+    "sha256": "9b1bf2ed345017781bee3947c35dc6a68385ddea0f592be8ca1b1b86a6d4d7d5",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopencore-amrnb",
+  "licence_declaree": "Apache-2.0",
+  "archives": [
+   {
+    "archive": "libopencore-amrnb-7dba8c322384.tar.gz",
+    "depot": "https://git.code.sf.net/p/opencore-amr/code",
+    "commit": "7dba8c32238418ce0b316a852b2224df586ca896",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 529211,
+    "sha256": "c1354a70427e0b8766cd1be9efafbe9692e5281625af95de5775c5972a5f3963",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libopencore-amrwb",
+  "licence_declaree": "Apache-2.0",
+  "archives": [
+   {
+    "archive": "libopencore-amrwb-7dba8c322384.tar.gz",
+    "depot": "https://git.code.sf.net/p/opencore-amr/code",
+    "commit": "7dba8c32238418ce0b316a852b2224df586ca896",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 529211,
+    "sha256": "c1354a70427e0b8766cd1be9efafbe9692e5281625af95de5775c5972a5f3963",
+    "sous_module": false,
+    "partage_avec": "libopencore-amrnb-7dba8c322384"
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "lzma",
+  "licence_declaree": "domaine public / 0BSD (xz)",
+  "archives": [
+   {
+    "archive": "lzma-f54febc54060.tar.gz",
+    "depot": "https://github.com/tukaani-project/xz.git",
+    "commit": "f54febc540607b3bdee0a0e6793355df2a7e9f61",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "COPYING.0BSD",
+     "COPYING.GPLv2",
+     "COPYING.GPLv3",
+     "COPYING.LGPLv2.1"
+    ],
+    "octets": 1844936,
+    "sha256": "41c9b37b80a094334dbee5f5b3775d954f563a8fc2c22085bf4f14e0a02ce66a",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "sdl2",
+  "licence_declaree": "zlib (ffplay seulement)",
+  "archives": [
+   {
+    "archive": "sdl2-fe30456e94e8.tar.gz",
+    "depot": "https://github.com/libsdl-org/SDL.git",
+    "commit": "fe30456e94e89ef2cab50172121bffb7f7f50830",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 7887609,
+    "sha256": "93082612515020ed7907539d4f64120da0e3854eb282aa12e61a393c1bc65c83",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "liboapv",
+  "licence_declaree": "a qualifier",
+  "archives": [
+   {
+    "archive": "liboapv-3f0291391dbb.tar.gz",
+    "depot": "https://github.com/AcademySoftwareFoundation/openapv.git",
+    "commit": "3f0291391dbb1fbc27229b2543aad4ce778b0d72",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 138756041,
+    "sha256": "df2b8bda67d8e5ac4e07a0030d37b8f4b6460255da604a78426453be64dff1c0",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "glib",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "glib-5cf924587ed1.tar.gz",
+    "depot": "https://github.com/GNOME/glib.git",
+    "commit": "5cf924587ed152260d85c6ca8733546bcad5ee42",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 10296299,
+    "sha256": "392025dc275f39d7825b4af9d57b78269fbf1eb848efb438a8f30a482b7a2d38",
+    "sous_module": false
+   },
+   {
+    "archive": "glib-5cf924587ed1--subprojects_gvdb-93b9891602b0.tar.gz",
+    "depot": "https://github.com/GNOME/gvdb.git",
+    "commit": "93b9891602b0428e1303ba6e94b46de6a11314f8",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 26991,
+    "sha256": "f86a82fa851f68589d9067e8ccdb951629e4a8923c0017c27fc0e2b7119ca41d",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "cairo",
+  "licence_declaree": "LGPL-2.1 ou MPL-1.1 (au choix : LGPL-2.1)",
+  "archives": [
+   {
+    "archive": "cairo-07adef44b00a.tar.gz",
+    "depot": "https://gitlab.freedesktop.org/cairo/cairo.git",
+    "commit": "07adef44b00a9765e9bdb92c4e6f3772debc83c2",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "COPYING-LGPL-2.1",
+     "COPYING-MPL-1.1"
+    ],
+    "octets": 47864381,
+    "sha256": "c17dab5a5fa9c61d866b6e226a981b51b2450ed544308b783444e5adfaab9f8b",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "pango",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "pango-6bd640fdbdfe.tar.gz",
+    "depot": "https://github.com/GNOME/pango.git",
+    "commit": "6bd640fdbdfe4d751cc17e0fff25caa6a372d303",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 2586395,
+    "sha256": "5a1dae0ea0b28d5698d97553fa571550fd9b18427319c9abbcd316e9e4e6bf84",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "pixman",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "pixman-b88b92e512a3.tar.gz",
+    "depot": "https://gitlab.freedesktop.org/pixman/pixman.git",
+    "commit": "b88b92e512a33a222e08352e87ff90a57d33c7b5",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 848518,
+    "sha256": "b4946f7c3c9e29770931d799f7d3b95a8e3d1cc6973b9ae95785b262efc9d976",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "pcre2",
+  "licence_declaree": "BSD-3-Clause (avec exception de liaison PCRE2)",
+  "archives": [
+   {
+    "archive": "pcre2-49d26bca0069.tar.gz",
+    "depot": "https://github.com/PCRE2Project/pcre2.git",
+    "commit": "49d26bca00694ae940adde6d8bd056d8bfc168fa",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENCE.md"
+    ],
+    "octets": 5716728,
+    "sha256": "1716f08e3de94568ffe00c7fca3b62bff07ef1ba39d1d95565414d8b2e00152f",
+    "sous_module": false
+   },
+   {
+    "archive": "pcre2-49d26bca0069--deps_sljit-23d64b71b8f5.tar.gz",
+    "depot": "https://github.com/zherczeg/sljit.git",
+    "commit": "23d64b71b8f5fa51d774a01459770f7e1b68d371",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1467886,
+    "sha256": "0aa024a1a166401ecd8d3ec4b5df142d1c055a4033d8537d8a8545f4d14cc80d",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libffi",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "libffi-de7afe7aa9e8.tar.gz",
+    "depot": "https://github.com/libffi/libffi.git",
+    "commit": "de7afe7aa9e8ab7ac36429428a7222caae1e7988",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "LICENSE-BUILDTOOLS"
+    ],
+    "octets": 695370,
+    "sha256": "93b3a16560c113ff209a9d15887a15aa3d955c714affd7804f33318f197f72cc",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "zstd",
+  "licence_declaree": "BSD-3-Clause ou GPL-2.0 (BSD retenue)",
+  "archives": [
+   {
+    "archive": "zstd-de6359d7ea29.tar.gz",
+    "depot": "https://github.com/facebook/zstd.git",
+    "commit": "de6359d7ea2949afa1407ed2fc2423777ebf1e23",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "LICENSE"
+    ],
+    "octets": 2542653,
+    "sha256": "c433ac1863eb6a7e9eb10411b2c9005eaa40d228b67b374393b1d089594e3e40",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libpng",
+  "licence_declaree": "libpng-2.0 (permissive)",
+  "archives": [
+   {
+    "archive": "libpng-5408ee7a2e56.tar.gz",
+    "depot": "https://github.com/glennrp/libpng.git",
+    "commit": "5408ee7a2e56555cc4b0acc4051ae241fee38cf3",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.md"
+    ],
+    "octets": 1169731,
+    "sha256": "fac22a3f6de9a644fd4221f03c8a425ef4c1f2ca5a27ae66e0c8b1f6829614fa",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "brotli",
+  "licence_declaree": "MIT",
+  "archives": [
+   {
+    "archive": "brotli-3dce8720b741.tar.gz",
+    "depot": "https://github.com/google/brotli.git",
+    "commit": "3dce8720b74194027c7b4cf42dee5bd159786df5",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 678380,
+    "sha256": "267cd4422bbbf2b46fad54238df1d84d7f5d854d2462a4ce9a988e356cd9a69f",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libogg",
+  "licence_declaree": "BSD-3-Clause",
+  "archives": [
+   {
+    "archive": "libogg-06a5e0262cdc.tar.gz",
+    "depot": "https://github.com/xiph/ogg.git",
+    "commit": "06a5e0262cdc28aa4ae6797627a783b5010440f0",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 255851,
+    "sha256": "a5185ab652b8740b4207637eb0075ddac5b4e4f44b24cc6a50cceb216602b71d",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libudfread",
+  "licence_declaree": "LGPL-2.1+",
+  "archives": [
+   {
+    "archive": "libudfread-b0bc6957e7e0.tar.gz",
+    "depot": "https://code.videolan.org/videolan/libudfread.git",
+    "commit": "b0bc6957e7e07d5f35391f210596d9eb71cffdd9",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 112987,
+    "sha256": "1857fee2ae78adb7c032b9a3b6d9a91cf7d8c01c714cfadf67a3e877dc9fdf81",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "openssl",
+  "licence_declaree": "Apache-2.0",
+  "archives": [
+   {
+    "archive": "openssl-c8bd5a571085.tar.gz",
+    "depot": "https://github.com/openssl/openssl.git",
+    "commit": "c8bd5a57108599ac650bbae77fcabe3109dab2e8",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 55273684,
+    "sha256": "49b6dba22d04e6434d7495cd82c8172213d291cf21a56b661043ba34d427d4a5",
+    "sous_module": false
+   },
+   {
+    "archive": "openssl-c8bd5a571085--pyca-cryptography-0e855f952693.tar.gz",
+    "depot": "https://github.com/pyca/cryptography.git",
+    "commit": "0e855f952693c8b730abb2fc5a84dfc69562f210",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE",
+     "LICENSE.APACHE",
+     "LICENSE.BSD"
+    ],
+    "octets": 36122562,
+    "sha256": "1ab4b992938cfd2346c62da89fa2a23d25a519e6d3888a4a9c5e63ef6c190c25",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--krb5-784c38f50e70.tar.gz",
+    "depot": "https://github.com/krb5/krb5",
+    "commit": "784c38f50e70a739400cdd3f2620bac2e2788e6c",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "NOTICE"
+    ],
+    "octets": 4636688,
+    "sha256": "6cfd158ab3c3db67a9aef7b814178d63acfa88222fb445da370702e8df319799",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--gost-engine-74b1f4fddbc2.tar.gz",
+    "depot": "https://github.com/gost-engine/engine",
+    "commit": "74b1f4fddbc2d6de969815b1992ddc1ae7c643fe",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1660934,
+    "sha256": "999f6d88375238e4f2d2d65f2cb0d07142efe8aa174621f3f10d9f72c22bba3e",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--gost-engine-74b1f4fddbc2--libprov-0b445c73ae1e.tar.gz",
+    "depot": "https://github.com/provider-corner/libprov.git",
+    "commit": "0b445c73ae1e87577430c6884cdeeca1afa36dbd",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 12302,
+    "sha256": "c3260bdccffbd40a2a851d0cfdb0ed35716e015bcf0c050334073207be9d5796",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--wycheproof-aca47066256c.tar.gz",
+    "depot": "https://github.com/google/wycheproof",
+    "commit": "aca47066256c167f0ce04d611d718cc85654341e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 27227092,
+    "sha256": "69fcfe24ee7c4681a983c608601d4dca2f14a5134718b2e2fc15c277b545ac92",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--tlsfuzzer-61f45d970129.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/tlsfuzzer",
+    "commit": "61f45d9701294fd87ef92d2a7e3dfb076653a562",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 5217196,
+    "sha256": "4a537c7c6f1c8d6cb02948ff8363f511df396eaa3a6b8e3170dcd1a77a1bc1e5",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--python-ecdsa-4096fa017159.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/python-ecdsa",
+    "commit": "4096fa01715929e08b97e73f3173aee9d57f2a3f",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 191638,
+    "sha256": "518a52e12bbf664eeb3905aca30ef79cd05aa9529fc6aeb91b2dc7b40e8255ca",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--tlslite-ng-77ef321dde1a.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/tlslite-ng",
+    "commit": "77ef321dde1a9e6bcf94d73c80f8789a770d8031",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 521122,
+    "sha256": "492a8bf92c8460bf50e9bee7cee6b22980483702f13d24dd5d66e07e34aecb04",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--oqs-provider-7bc597c04b53.tar.gz",
+    "depot": "https://github.com/open-quantum-safe/oqs-provider.git",
+    "commit": "7bc597c04b534ddea9b6654481deb31ded8e1bbc",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 223112,
+    "sha256": "7fb5fdb2f4d37e6d13e8b1dc4a23a4b406a2213838ee3d565ce36add4cc8823e",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--cloudflare-quiche-7ab6a55cfe47.tar.gz",
+    "depot": "https://github.com/cloudflare/quiche",
+    "commit": "7ab6a55cfe471267d61e4d28ba43d41defcd87e0",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 672063,
+    "sha256": "7ea42bf4d1a02ee76096a382007c7a28c938de02eadae08a24bb25d008b8ca83",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--cloudflare-quiche-7ab6a55cfe47--quiche_deps_boringssl-f1c75347daa2.tar.gz",
+    "depot": "https://github.com/google/boringssl.git",
+    "commit": "f1c75347daa2ea81a941e953f2263e0a4d970c8d",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 43370600,
+    "sha256": "a65980574b05ce86bd8413b462f88678519804582975d8aed9421a8917188145",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--fuzz_corpora-ce771805c094.tar.gz",
+    "depot": "https://github.com/openssl/fuzz-corpora",
+    "commit": "ce771805c094d098c25a218bc8e9f7344eccbc5a",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE.txt"
+    ],
+    "octets": 3725074,
+    "sha256": "4d2b0191b76e42e1ddb36d30adaa0f6a19d63939406e45054ef026e19e8fab73",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--pkcs11-provider-64fc325ac0f9.tar.gz",
+    "depot": "https://github.com/latchset/pkcs11-provider.git",
+    "commit": "64fc325ac0f91d03d76b3546df2998d3a38c525b",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 281917,
+    "sha256": "f61220bc6b88dd46922f0c2148c29c93129b80179b4ae0a6260ded4650d66da2",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--pkcs11-provider-64fc325ac0f9--tlsfuzzer-32fcb0d8e78f.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/tlsfuzzer.git",
+    "commit": "32fcb0d8e78fd9ffc4568d11ba5916936a46af8c",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 5305325,
+    "sha256": "bbb495353e71e2f9a649e69955db31ff69fc829a0a70cc8c6197cd16b605ab8f",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--pkcs11-provider-64fc325ac0f9--python-ecdsa-ea9666903c10.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/python-ecdsa.git",
+    "commit": "ea9666903c109a8e88a37eb1c60d4e98f01f0299",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 191652,
+    "sha256": "0229b7920afc7fc2dfc0d52edce6b7e06661b4a12b77fb5c6b0556b6660ea748",
+    "sous_module": true
+   },
+   {
+    "archive": "openssl-c8bd5a571085--pkcs11-provider-64fc325ac0f9--tlslite-ng-4e16574d7c52.tar.gz",
+    "depot": "https://github.com/tlsfuzzer/tlslite-ng.git",
+    "commit": "4e16574d7c52f17c81c3f5e0aa547776a67fdf8e",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 610468,
+    "sha256": "efe4ca3c2d4aa85472d4872c43bd05b2ac98f6a2c8cdf6a4b19b8c7ab8c086b8",
+    "sous_module": true
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "libunibreak",
+  "licence_declaree": "zlib",
+  "archives": [
+   {
+    "archive": "libunibreak-ff24f284a567.tar.gz",
+    "depot": "https://github.com/adah1972/libunibreak.git",
+    "commit": "ff24f284a567a006c183b3507b6c650d6ec68b94",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENCE"
+    ],
+    "octets": 349377,
+    "sha256": "dc22a23ca0895e422fc262d9df8525925db4f1890def92210f49430860106b7a",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "mingw",
+  "licence_declaree": "ZPL-2.1 / domaine public (runtime mingw-w64)",
+  "archives": [
+   {
+    "archive": "mingw-41eb042358a5.tar.gz",
+    "depot": "https://git.code.sf.net/p/mingw-w64/mingw-w64.git",
+    "commit": "41eb042358a52011b35350392130dcdc94a8ead8",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING",
+     "COPYING.MinGW-w64",
+     "COPYING.MinGW-w64-runtime"
+    ],
+    "octets": 15900916,
+    "sha256": "fd2e6d4e4a69593296269c5597ef9183b1ee18885518dd487c19277b01e53683",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "xxhash",
+  "licence_declaree": "BSD-2-Clause (bibliotheque)",
+  "archives": [
+   {
+    "archive": "xxhash-2ec67caeb18e.tar.gz",
+    "depot": "https://github.com/Cyan4973/xxHash.git",
+    "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 1234165,
+    "sha256": "27536d836831e4c0a31d45fd759724e702d0eb98b89c9adef6946d9dcb2f05f9",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "vapoursynth",
+  "licence_declaree": "LGPL-2.1+ (en-tetes de compilation)",
+  "archives": [
+   {
+    "archive": "vapoursynth-e0fadcc1c897.tar.gz",
+    "depot": "https://github.com/vapoursynth/vapoursynth.git",
+    "commit": "e0fadcc1c8977e99b11ce2e478996a867a939874",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING.LESSER"
+    ],
+    "octets": 1147200,
+    "sha256": "c058a773e8739674aac8363d573fbe5748c4adfb8df7233f458a3c91eae4e6e9",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "gnulib",
+  "licence_declaree": "GPL-3.0+ / LGPL-2.1+ selon fichier (sous-module de libiconv)",
+  "archives": [
+   {
+    "archive": "gnulib-f9e4c24e9bf3.tar.gz",
+    "depot": "https://git.savannah.gnu.org/git/gnulib.git",
+    "commit": "f9e4c24e9bf3f878a11505a8d06bec965f0fca02",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "COPYING"
+    ],
+    "octets": 9581463,
+    "sha256": "3472e9a74311d1111da4b4b75eea6e552b3faa552f9c3de7bc30ec3c10de5a1f",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "opencl-icd-loader",
+  "licence_declaree": "Apache-2.0",
+  "archives": [
+   {
+    "archive": "opencl-icd-loader-d0be526adb15.tar.gz",
+    "depot": "https://github.com/KhronosGroup/OpenCL-ICD-Loader.git",
+    "commit": "d0be526adb156de7f701024acc811182c984d4c5",
+    "commit_verifie": true,
+    "methode": "superficielle",
+    "licences": [
+     "LICENSE"
+    ],
+    "octets": 116180,
+    "sha256": "587e7c4a11a9d8298c435462c79ec2c6fbedde767a9698ac108a261b6862bdb3",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ },
+ {
+  "lib": "librsvg-crates-cargo",
+  "licence_declaree": "MIT / Apache-2.0 / MPL-2.0 selon crate",
+  "archives": [
+   {
+    "archive": "librsvg-crates-cargo-a6ab2529560d.tar.gz",
+    "depot": "https://static.crates.io",
+    "commit": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+    "commit_verifie": true,
+    "methode": "somme SHA-256 de chaque crate comparée au Cargo.lock",
+    "licences": [
+     "(dans chaque .crate)"
+    ],
+    "octets": 38289722,
+    "sha256": "59ed6f965e6d99d8bfc7a923c805f6421c5b143e2ed76b59315a4093633a95ee",
+    "sous_module": false
+   }
+  ],
+  "etat": "ok"
+ }
+]

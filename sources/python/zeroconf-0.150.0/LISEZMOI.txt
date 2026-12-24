@@ -1,0 +1,22 @@
+zeroconf 0.150.0 livré avec Brinkyo — source correspondante / corresponding source / fuente correspondiente
+==========================================================================================================
+
+FR — Brinkyo (DB CONSULTIA) distribue la bibliothèque Python zeroconf 0.150.0 (découverte réseau mDNS), sous licence GNU LGPL
+v2.1 ou ultérieure, telle que publiée sur PyPI, sans modification par Brinkyo. Ce dossier contient son code source (archive
+officielle, SHA-256 dans SHA256SUMS, identique à celle de PyPI) et le texte de la licence. Remplacement : dans le paquet Microsoft
+Store comme avec l'installateur, créez %LOCALAPPDATA%\bridgy\python-remplacement\ , copiez-y votre dossier `zeroconf`
+modifié, créez un fichier vide ACTIVER.txt et redémarrez Brinkyo ; procédure complète et règles de sécurité :
+THIRD_PARTY_NOTICES.txt (livré avec Brinkyo). Contact : support@brinkyo.com.
+
+EN — Brinkyo (DB CONSULTIA) ships the Python library zeroconf 0.150.0 (mDNS network discovery) under the GNU LGPL v2.1 or later,
+as published on PyPI, unmodified. This folder holds its source code (official archive, SHA-256 in SHA256SUMS, identical to PyPI's)
+and the licence text. Replacement: in the Microsoft Store package as with the installer, create
+%LOCALAPPDATA%\bridgy\python-remplacement\ , copy your modified `zeroconf` folder into it, create an empty ACTIVER.txt file and
+restart Brinkyo; full procedure and security rules: THIRD_PARTY_NOTICES.txt (shipped with Brinkyo). Contact: support@brinkyo.com.
+
+ES — Brinkyo (DB CONSULTIA) incluye la biblioteca Python zeroconf 0.150.0 (descubrimiento de red mDNS) bajo la licencia GNU LGPL
+v2.1 o posterior, tal como se publica en PyPI, sin modificar. Esta carpeta contiene su código fuente (archivo oficial, SHA-256 en
+SHA256SUMS, idéntico al de PyPI) y el texto de la licencia. Sustitución: en el paquete de Microsoft Store igual que con el
+instalador, cree %LOCALAPPDATA%\bridgy\python-remplacement\ , copie allí su carpeta `zeroconf` modificada, cree un archivo vacío
+ACTIVER.txt y reinicie Brinkyo; procedimiento completo y reglas de seguridad: THIRD_PARTY_NOTICES.txt (incluido con Brinkyo).
+Contacto: support@brinkyo.com.

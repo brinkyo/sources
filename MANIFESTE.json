@@ -1,0 +1,48 @@
+{
+ "editeur": "DB CONSULTIA — Brinkyo",
+ "contact": "support@brinkyo.com",
+ "jeux": [
+  {
+   "dossier": "sources/ffmpeg/n8.1.4-fc652537fd",
+   "titre": "FFmpeg n8.1.4 (commit fc652537fd) — source et recette de compilation",
+   "licence": "GNU LGPL v3",
+   "fichiers": 9,
+   "octets": 17175014,
+   "somme_sha256": "sources/ffmpeg/n8.1.4-fc652537fd/SHA256SUMS",
+   "empreinte_des_sommes": "23b92a277c8becae1d05e77bb365f5be5baf09c690102f563671943e3cb77b69",
+   "page": "sources/ffmpeg/n8.1.4-fc652537fd/LISEZMOI.txt"
+  },
+  {
+   "dossier": "sources/bibliotheques/n8.1.4-fc652537fd",
+   "titre": "Bibliothèques liées au build FFmpeg — sources",
+   "licence": "licences propres à chaque bibliothèque (voir LISTE.txt)",
+   "fichiers": 130,
+   "octets": 1476596327,
+   "somme_sha256": "sources/bibliotheques/n8.1.4-fc652537fd/SHA256SUMS",
+   "empreinte_des_sommes": "c742499cc2e0b1b01eb0af0ea3dc18cda4a234814da34d119444927e468572b2",
+   "page": "sources/bibliotheques/n8.1.4-fc652537fd/LISTE.txt"
+  },
+  {
+   "dossier": "sources/qt/6.11.2",
+   "titre": "Qt 6.11.2 et Qt for Python (PySide6) 6.11.2 — sources correspondantes",
+   "licence": "GNU LGPL v3",
+   "fichiers": 9,
+   "octets": 73076587,
+   "somme_sha256": "sources/qt/6.11.2/SHA256SUMS",
+   "empreinte_des_sommes": "ec8a966d9c57a7252ff6aa05fa7734ce1832de95f9f290571e1b3c92df8495b2",
+   "page": "sources/qt/6.11.2/LISEZMOI.txt"
+  },
+  {
+   "dossier": "sources/python/zeroconf-0.150.0",
+   "titre": "zeroconf 0.150.0 — source correspondante",
+   "licence": "GNU LGPL v2.1 ou ultérieure",
+   "fichiers": 5,
+   "octets": 241008,
+   "somme_sha256": "sources/python/zeroconf-0.150.0/SHA256SUMS",
+   "empreinte_des_sommes": "dccc5f1fd7943a0687db144b947b685f4ebaeb93dbc1419c69312ecfbb53cc91",
+   "page": "sources/python/zeroconf-0.150.0/LISEZMOI.txt"
+  }
+ ],
+ "total_fichiers": 153,
+ "total_octets": 1567088936
+}

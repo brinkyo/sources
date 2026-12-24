@@ -1,0 +1,700 @@
+{
+ "ffmpeg_commit": "fc652537fd46691a7f29c9dcd2de4aaca45cec6f",
+ "recette_commit": "0b392d468c422feddf541738819e53fcc5a857c4",
+ "bibliotheques": [
+  {
+   "lib": "amf",
+   "licence": "MIT",
+   "script": "50-amf.sh",
+   "repo": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+   "commit": "57ee0cfb0e1a08d9041f77435653794c1b012be0",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "chromaprint",
+   "licence": "LGPL-2.1+ (MIT pour une partie)",
+   "script": "50-chromaprint.sh",
+   "repo": "https://github.com/acoustid/chromaprint.git",
+   "commit": "3b38c100022bdfb49be7797c4828a476f1621d55",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "ffnvcodec",
+   "licence": "MIT",
+   "script": "50-ffnvcodec.sh",
+   "repo": "https://github.com/FFmpeg/nv-codec-headers.git",
+   "commit": "f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "fontconfig",
+   "licence": "MIT-like",
+   "script": "45-fonts/35-fontconfig.sh",
+   "repo": "https://gitlab.freedesktop.org/fontconfig/fontconfig.git",
+   "commit": "bb21be622280981392c0335fc22202fbba46d247",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "gmp",
+   "licence": "LGPL-3.0+ ou GPL-2.0+ (double licence : LGPL-3.0 retenue)",
+   "script": "25-gmp.sh",
+   "repo": "https://github.com/BtbN/gmplib.git",
+   "commit": "f9095918ead819c0a2340232891b5acac24b8085",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "iconv",
+   "licence": "domaine public (win-iconv)",
+   "script": "20-libiconv.sh",
+   "repo": "https://git.savannah.gnu.org/git/libiconv.git",
+   "commit": "baaba39736e3b498e1597bf0e5e899b1f753fb01",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "lcms2",
+   "licence": "MIT",
+   "script": "45-lcms2.sh",
+   "repo": "https://github.com/mm2/Little-CMS.git",
+   "commit": "ed288c301bd85eaabcb9e1ae0f73540c5f129e1e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libaom",
+   "licence": "BSD-2-Clause + AOM Patent License",
+   "script": "50-aom.sh",
+   "repo": "https://aomedia.googlesource.com/aom",
+   "commit": "aac27b8f291ed449fac576bcce0ad0ca189be851",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libaribb24",
+   "licence": "LGPL-3.0",
+   "script": "50-libaribb24.sh",
+   "repo": "https://github.com/nkoriyama/aribb24.git",
+   "commit": "5e9be272f96e00f15a2f3c5f8ba7e124862aec38",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libaribcaption",
+   "licence": "MIT (a verifier)",
+   "script": "50-libaribcaption.sh",
+   "repo": "https://github.com/xqq/libaribcaption.git",
+   "commit": "d59c9d6403645dd7e8098b02b887a6723b15259b",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libass",
+   "licence": "ISC",
+   "script": "50-libass.sh",
+   "repo": "https://github.com/libass/libass.git",
+   "commit": "21b5a54fceff49c126c201d4b51c6445287a5072",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libbluray",
+   "licence": "LGPL-2.1+",
+   "script": "50-libbluray.sh",
+   "repo": "https://code.videolan.org/videolan/libbluray.git",
+   "commit": "4613535451af402c6d72665e8cd88be1b29c9158",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libdav1d",
+   "licence": "BSD-2-Clause",
+   "script": "50-dav1d.sh",
+   "repo": "https://code.videolan.org/videolan/dav1d.git",
+   "commit": "6c7bee685677fd997a431302be4fea8ea4017606",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libfreetype",
+   "licence": "FreeType License (BSD-like) ou GPL-2.0 : FTL retenue",
+   "script": "45-fonts/25-freetype.sh",
+   "repo": "https://gitlab.freedesktop.org/freetype/freetype.git",
+   "commit": "dbb00e529e69a2be629a9ef98498e4f9b188aab1",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libfribidi",
+   "licence": "LGPL-2.1+",
+   "script": "25-fribidi.sh",
+   "repo": "https://github.com/fribidi/fribidi.git",
+   "commit": "15393e4937aa95bcf865d92143735746aeb654fa",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libgme",
+   "licence": "LGPL-2.1+",
+   "script": "50-gme.sh",
+   "repo": "https://github.com/libgme/game-music-emu.git",
+   "commit": "8238afd9503a59ffcec0e2685584d5ce819ad7c6",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libharfbuzz",
+   "licence": "MIT",
+   "script": "45-fonts/45-harfbuzz.sh",
+   "repo": "https://github.com/harfbuzz/harfbuzz.git",
+   "commit": "8f1a4e0634a35182e5dd04401edcf57acf5eb12e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libjxl",
+   "licence": "BSD-3-Clause",
+   "script": "50-libjxl/50-libjxl.sh",
+   "repo": "https://github.com/libjxl/libjxl.git",
+   "commit": "a14f4e0ff32c07cbd19eae144c850e8bbfee2261",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libkvazaar",
+   "licence": "BSD-3-Clause",
+   "script": "50-kvazaar.sh",
+   "repo": "https://github.com/ultravideo/kvazaar.git",
+   "commit": "96aa3ed05a9a86b422d307b8618c91d12919bc73",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "liblcevc-dec",
+   "licence": "BSD-3-Clause-Clear + brevets V-Nova (a verifier)",
+   "script": "50-lcevcdec.sh",
+   "repo": "https://github.com/v-novaltd/LCEVCdec.git",
+   "commit": "e295d8438ba554bc541fb269baa9cbd567b626a8",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libmp3lame",
+   "licence": "LGPL-2.0+",
+   "script": "50-libmp3lame.sh",
+   "repo": "https://svn.code.sf.net/p/lame/svn/trunk/lame",
+   "commit": "",
+   "rev_svn": "7153",
+   "tag": ""
+  },
+  {
+   "lib": "libopenh264",
+   "licence": "BSD-2-Clause (brevets H.264 : licence binaire Cisco hors de cette build)",
+   "script": "50-openh264.sh",
+   "repo": "https://github.com/cisco/openh264.git",
+   "commit": "1bca62311e447fd9c39fc93de2c4b96cd5ce971c",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libopenjpeg",
+   "licence": "BSD-2-Clause",
+   "script": "50-openjpeg.sh",
+   "repo": "https://github.com/uclouvain/openjpeg.git",
+   "commit": "8314119b067c0fc77834731168daaebd379fdb12",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libopenmpt",
+   "licence": "BSD-3-Clause",
+   "script": "50-openmpt.sh",
+   "repo": "https://github.com/OpenMPT/openmpt.git",
+   "commit": "ad7ba02b3fd1212e65cca02c41476af4368491ce",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libopus",
+   "licence": "BSD-3-Clause",
+   "script": "50-libopus.sh",
+   "repo": "https://github.com/xiph/opus.git",
+   "commit": "f1afc4222aff7c5456d27581ec618ae64158fbe1",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libplacebo",
+   "licence": "LGPL-2.1+",
+   "script": "50-libplacebo.sh",
+   "repo": "https://code.videolan.org/videolan/libplacebo.git",
+   "commit": "e608e5b799b6515af2689fddbbed66ffae7b724c",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "librav1e",
+   "licence": "BSD-2-Clause + Patent",
+   "script": "50-rav1e.sh",
+   "repo": "https://github.com/xiph/rav1e.git",
+   "commit": "31435de9d76fddd38f6dcc31d4014574cebb2092",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "librist",
+   "licence": "BSD-2-Clause (a verifier)",
+   "script": "50-librist/50-librist.sh",
+   "repo": "https://code.videolan.org/rist/librist.git",
+   "commit": "a911bee8904d88beb1ccd3349ff9a3de1cadc1a6",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "librsvg",
+   "licence": "LGPL-2.1+ (composants Rust MIT / Apache-2.0 lies statiquement)",
+   "script": "50-librsvg/99-librsvg.sh",
+   "repo": "https://github.com/GNOME/librsvg.git",
+   "commit": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libshaderc",
+   "licence": "Apache-2.0",
+   "script": "47-vulkan/50-shaderc.sh",
+   "repo": "https://github.com/google/shaderc.git",
+   "commit": "05814952134d09f8b54ae925afe578fc341cf6c1",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libsnappy",
+   "licence": "BSD-3-Clause",
+   "script": "50-snappy.sh",
+   "repo": "https://github.com/google/snappy.git",
+   "commit": "946606459314e55d029c85f9a8c46f8809467f0f",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libsoxr",
+   "licence": "LGPL-2.1+",
+   "script": "50-soxr.sh",
+   "repo": "https://git.code.sf.net/p/soxr/code",
+   "commit": "945b592b70470e29f917f4de89b4281fbbd540c0",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libsrt",
+   "licence": "MPL-2.0",
+   "script": "50-srt.sh",
+   "repo": "https://github.com/Haivision/srt.git",
+   "commit": "23af65f7dafb0f65b80312b859f80aeece557924",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libssh",
+   "licence": "LGPL-2.1",
+   "script": "50-libssh.sh",
+   "repo": "https://gitlab.com/libssh/libssh-mirror.git",
+   "commit": "5138d46fd3b844d525b05938bf55a6d0d924c8d2",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libsvtav1",
+   "licence": "BSD-3-Clause-Clear + AOM Patent License",
+   "script": "50-svtav1.sh",
+   "repo": "https://github.com/AOMediaCodec/SVT-AV1.git",
+   "commit": "5fdf6b2f373bd96256bb6b45f892077b1b4431d9",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libtheora",
+   "licence": "BSD-3-Clause",
+   "script": "50-libtheora.sh",
+   "repo": "https://github.com/xiph/theora.git",
+   "commit": "28fd5ec77f0ad0e07a371cef1047828116f6bd8a",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libtwolame",
+   "licence": "LGPL-2.1+",
+   "script": "50-twolame.sh",
+   "repo": "https://github.com/njh/twolame.git",
+   "commit": "6fced852d4d5cfad58cf9dbe3ea619b08e87d398",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libuavs3d",
+   "licence": "BSD-2-Clause",
+   "script": "50-uavs3d.sh",
+   "repo": "https://github.com/uavs3/uavs3d.git",
+   "commit": "0e20d2c291853f196c68922a264bcd8471d75b68",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libvmaf",
+   "licence": "BSD-2-Clause + Patent",
+   "script": "45-vmaf.sh",
+   "repo": "https://github.com/Netflix/vmaf.git",
+   "commit": "cf677baaa039723876fff8c2677164f25102e684",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libvorbis",
+   "licence": "BSD-3-Clause",
+   "script": "45-libvorbis.sh",
+   "repo": "https://github.com/xiph/vorbis.git",
+   "commit": "1b75110b5a2754ba1931d82dd83cb822b266a21d",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libvpl",
+   "licence": "MIT",
+   "script": "50-onevpl.sh",
+   "repo": "https://github.com/intel/libvpl.git",
+   "commit": "412c5cffe3022d5ebb8a955c3b30afe7bd2e3929",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libvpx",
+   "licence": "BSD-3-Clause",
+   "script": "50-libvpx.sh",
+   "repo": "https://chromium.googlesource.com/webm/libvpx",
+   "commit": "7e000a41a7727d5b9477dbbe5727431560d6a16c",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libvvenc",
+   "licence": "BSD-3-Clause-Clear + patent",
+   "script": "50-vvenc.sh",
+   "repo": "https://github.com/fraunhoferhhi/vvenc.git",
+   "commit": "7804c92e133983e5d81c88d0ae642201d73ee457",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libwebp",
+   "licence": "BSD-3-Clause",
+   "script": "50-libwebp.sh",
+   "repo": "https://chromium.googlesource.com/webm/libwebp",
+   "commit": "67b8354c37d21f36d6d5cdd027ca0bcf94d3243d",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libxml2",
+   "licence": "MIT",
+   "script": "25-libxml2.sh",
+   "repo": "https://github.com/GNOME/libxml2.git",
+   "commit": "21c8223ac091b81d5914c52eb20b1b063e29cb92",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libzimg",
+   "licence": "WTFPL-2.0",
+   "script": "50-zimg.sh",
+   "repo": "https://github.com/sekrit-twc/zimg.git",
+   "commit": "67e0603271c080e22c8429856dd4a8a56587e61e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libzmq",
+   "licence": "LGPL-3.0 + exception statique",
+   "script": "50-libzmq.sh",
+   "repo": "https://github.com/zeromq/libzmq.git",
+   "commit": "46493370217ac135246617fa2f6ac819d8b61bfc",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "lv2",
+   "licence": "ISC",
+   "script": "50-lilv/96-lv2.sh",
+   "repo": "https://github.com/lv2/lv2.git",
+   "commit": "3c57dae600a5ad8d05acd53ee3490f7d91cb7be6",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "openal",
+   "licence": "LGPL-2.0+",
+   "script": "50-openal.sh",
+   "repo": "https://github.com/kcat/openal-soft.git",
+   "commit": "0609c8df5848040a13d67d790ac65ed95fad265f",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "opencl",
+   "licence": "Khronos (Apache-2.0)",
+   "script": "45-opencl.sh",
+   "repo": "https://github.com/KhronosGroup/OpenCL-Headers.git",
+   "commit": "82f60316cc142e7b21dc1d8983b26de18858fbd9",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "schannel",
+   "licence": "systeme Windows",
+   "script": "50-schannel.sh",
+   "repo": "",
+   "commit": "",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "vulkan",
+   "licence": "Apache-2.0 / MIT",
+   "script": "47-vulkan/45-vulkan-loader.sh",
+   "repo": "https://github.com/BtbN/Vulkan-Shim-Loader.git",
+   "commit": "65b3936528cd92eb4ea3de485d03f858a3850484",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "zlib",
+   "licence": "zlib",
+   "script": "20-zlib.sh",
+   "repo": "https://github.com/madler/zlib.git",
+   "commit": "99623ef7097352da7993ba614161fd6a311e046e",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libopencore-amrnb",
+   "licence": "Apache-2.0",
+   "script": "50-opencore-amr.sh",
+   "repo": "https://git.code.sf.net/p/opencore-amr/code",
+   "commit": "7dba8c32238418ce0b316a852b2224df586ca896",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libopencore-amrwb",
+   "licence": "Apache-2.0",
+   "script": "50-opencore-amr.sh",
+   "repo": "https://git.code.sf.net/p/opencore-amr/code",
+   "commit": "7dba8c32238418ce0b316a852b2224df586ca896",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "lzma",
+   "licence": "domaine public / 0BSD (xz)",
+   "script": "25-xz.sh",
+   "repo": "https://github.com/tukaani-project/xz.git",
+   "commit": "f54febc540607b3bdee0a0e6793355df2a7e9f61",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "sdl2",
+   "licence": "zlib (ffplay seulement)",
+   "script": "50-sdl.sh",
+   "repo": "https://github.com/libsdl-org/SDL.git",
+   "commit": "fe30456e94e89ef2cab50172121bffb7f7f50830",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "liboapv",
+   "licence": "a qualifier",
+   "script": "50-openapv.sh",
+   "repo": "https://github.com/AcademySoftwareFoundation/openapv.git",
+   "commit": "3f0291391dbb1fbc27229b2543aad4ce778b0d72",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "glib",
+   "licence": "LGPL-2.1+",
+   "script": "50-librsvg/10-glib.sh",
+   "repo": "https://github.com/GNOME/glib.git",
+   "commit": "5cf924587ed152260d85c6ca8733546bcad5ee42",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "cairo",
+   "licence": "LGPL-2.1 ou MPL-1.1 (au choix : LGPL-2.1)",
+   "script": "50-librsvg/20-cairo.sh",
+   "repo": "https://gitlab.freedesktop.org/cairo/cairo.git",
+   "commit": "07adef44b00a9765e9bdb92c4e6f3772debc83c2",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "pango",
+   "licence": "LGPL-2.1+",
+   "script": "50-librsvg/30-pango.sh",
+   "repo": "https://github.com/GNOME/pango.git",
+   "commit": "6bd640fdbdfe4d751cc17e0fff25caa6a372d303",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "pixman",
+   "licence": "MIT",
+   "script": "45-pixman.sh",
+   "repo": "https://gitlab.freedesktop.org/pixman/pixman.git",
+   "commit": "b88b92e512a33a222e08352e87ff90a57d33c7b5",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "pcre2",
+   "licence": "BSD-3-Clause (avec exception de liaison PCRE2)",
+   "script": "45-pcre2.sh",
+   "repo": "https://github.com/PCRE2Project/pcre2.git",
+   "commit": "49d26bca00694ae940adde6d8bd056d8bfc168fa",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libffi",
+   "licence": "MIT",
+   "script": "45-libffi.sh",
+   "repo": "https://github.com/libffi/libffi.git",
+   "commit": "de7afe7aa9e8ab7ac36429428a7222caae1e7988",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "zstd",
+   "licence": "BSD-3-Clause ou GPL-2.0 (BSD retenue)",
+   "script": "45-zstd.sh",
+   "repo": "https://github.com/facebook/zstd.git",
+   "commit": "de6359d7ea2949afa1407ed2fc2423777ebf1e23",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libpng",
+   "licence": "libpng-2.0 (permissive)",
+   "script": "25-libpng.sh",
+   "repo": "https://github.com/glennrp/libpng.git",
+   "commit": "5408ee7a2e56555cc4b0acc4051ae241fee38cf3",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "brotli",
+   "licence": "MIT",
+   "script": "45-brotli.sh",
+   "repo": "https://github.com/google/brotli.git",
+   "commit": "3dce8720b74194027c7b4cf42dee5bd159786df5",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libogg",
+   "licence": "BSD-3-Clause",
+   "script": "25-libogg.sh",
+   "repo": "https://github.com/xiph/ogg.git",
+   "commit": "06a5e0262cdc28aa4ae6797627a783b5010440f0",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "libudfread",
+   "licence": "LGPL-2.1+",
+   "script": "45-libudfread.sh",
+   "repo": "https://code.videolan.org/videolan/libudfread.git",
+   "commit": "b0bc6957e7e07d5f35391f210596d9eb71cffdd9",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "openssl",
+   "licence": "Apache-2.0",
+   "script": "25-openssl.sh",
+   "repo": "https://github.com/openssl/openssl.git",
+   "commit": "c8bd5a57108599ac650bbae77fcabe3109dab2e8",
+   "rev_svn": "",
+   "tag": "openssl-3.6.5"
+  },
+  {
+   "lib": "libunibreak",
+   "licence": "zlib",
+   "script": "45-libunibreak.sh",
+   "repo": "https://github.com/adah1972/libunibreak.git",
+   "commit": "ff24f284a567a006c183b3507b6c650d6ec68b94",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "mingw",
+   "licence": "ZPL-2.1 / domaine public (runtime mingw-w64)",
+   "script": "10-mingw.sh",
+   "repo": "https://git.code.sf.net/p/mingw-w64/mingw-w64.git",
+   "commit": "41eb042358a52011b35350392130dcdc94a8ead8",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "xxhash",
+   "licence": "BSD-2-Clause (bibliotheque)",
+   "script": "45-xxhash.sh",
+   "repo": "https://github.com/Cyan4973/xxHash.git",
+   "commit": "2ec67caeb18ec15ae60c0853174331089acddfc0",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "vapoursynth",
+   "licence": "LGPL-2.1+ (en-tetes de compilation)",
+   "script": "50-vapoursynth.sh",
+   "repo": "https://github.com/vapoursynth/vapoursynth.git",
+   "commit": "e0fadcc1c8977e99b11ce2e478996a867a939874",
+   "rev_svn": "",
+   "tag": "R82"
+  },
+  {
+   "lib": "gnulib",
+   "licence": "GPL-3.0+ / LGPL-2.1+ selon fichier (sous-module de libiconv)",
+   "script": "20-libiconv.sh",
+   "repo": "https://git.savannah.gnu.org/git/gnulib.git",
+   "commit": "f9e4c24e9bf3f878a11505a8d06bec965f0fca02",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "opencl-icd-loader",
+   "licence": "Apache-2.0",
+   "script": "45-opencl.sh",
+   "repo": "https://github.com/KhronosGroup/OpenCL-ICD-Loader.git",
+   "commit": "d0be526adb156de7f701024acc811182c984d4c5",
+   "rev_svn": "",
+   "tag": ""
+  },
+  {
+   "lib": "librsvg-crates-cargo",
+   "licence": "MIT / Apache-2.0 / MPL-2.0 / autres, selon chaque crate (voir chaque .crate)",
+   "script": "50-librsvg/99-librsvg.sh",
+   "repo": "https://static.crates.io (registre officiel crates.io ; Cargo.lock de librsvg)",
+   "commit": "a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e",
+   "rev_svn": "",
+   "tag": ""
+  }
+ ],
+ "non_mappees": []
+}

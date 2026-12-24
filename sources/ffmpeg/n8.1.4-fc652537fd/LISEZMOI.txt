@@ -1,0 +1,36 @@
+FFmpeg livré avec Brinkyo — sources correspondantes / corresponding source / fuentes correspondientes
+=========================================================================================================
+
+FR — Brinkyo (DB CONSULTIA) distribue les bibliothèques FFmpeg n8.1.4-43-gfc652537fd-20261220 (build FFmpeg-Builds
+« win64-lgpl-shared »), sous licence GNU LGPL v3, compilées SANS --enable-gpl ni --enable-nonfree. Ce dossier
+contient le code source correspondant : l'archive du commit FFmpeg fc652537fd46691a7f29c9dcd2de4aaca45cec6f, la
+recette de compilation (FFmpeg-Builds, commit 0b392d468c422feddf541738819e53fcc5a857c4) et les empreintes.
+Les DLL (avcodec-62, avdevice-62, avfilter-11, avformat-62, avutil-60, swresample-6, swscale-9) se trouvent dans
+le dossier _internal\bin de Brinkyo et peuvent être remplacées par une version compatible. Installateur Windows de brinkyo.com : dossier modifiable. Paquet signé du
+Microsoft Store (lecture seule) : déposez les DLL modifiées dans %LOCALAPPDATA%\bridgy\ffmpeg-remplacement\ avec un fichier
+ACTIVER.txt (procédure et règles : THIRD_PARTY_NOTICES.txt, § 1, livré avec Brinkyo ; jamais appliqué au service Windows).
+Ce dossier comprend aussi les sources des bibliothèques liées statiquement par ces DLL (glib, cairo, pango, pixman,
+pcre2, crates Rust de librsvg, etc.). Sources des bibliothèques liées : ../../bibliotheques/n8.1.4-fc652537fd/ . Contact : support@brinkyo.com.
+
+EN — Brinkyo (DB CONSULTIA) ships the FFmpeg n8.1.4-43-gfc652537fd-20261220 libraries (FFmpeg-Builds
+"win64-lgpl-shared"), licensed under the GNU LGPL v3, built WITHOUT --enable-gpl or --enable-nonfree. This folder
+holds the corresponding source: the archive of FFmpeg commit fc652537fd46691a7f29c9dcd2de4aaca45cec6f, the build
+recipe (FFmpeg-Builds, commit 0b392d468c422feddf541738819e53fcc5a857c4) and checksums. The DLLs are in Brinkyo's
+_internal\bin folder and may be replaced with a compatible version. Windows installer from brinkyo.com: writable folder. Signed Microsoft
+Store package (read-only): put the modified DLLs in %LOCALAPPDATA%\bridgy\ffmpeg-remplacement\ with a file named
+ACTIVER.txt (procedure and rules: THIRD_PARTY_NOTICES.txt, section 1, shipped with Brinkyo; never applied to the Windows service). The linked-libraries folder
+also holds the sources of the libraries these DLLs link statically (glib, cairo, pango, pixman, pcre2, librsvg's
+Rust crates, etc.). Sources of the linked libraries:
+../../bibliotheques/n8.1.4-fc652537fd/ . Contact: support@brinkyo.com.
+
+ES — Brinkyo (DB CONSULTIA) distribuye las bibliotecas FFmpeg n8.1.4-43-gfc652537fd-20261220 (compilación
+FFmpeg-Builds «win64-lgpl-shared»), con licencia GNU LGPL v3, compiladas SIN --enable-gpl ni --enable-nonfree.
+Esta carpeta contiene el código fuente correspondiente: el archivo del commit de FFmpeg
+fc652537fd46691a7f29c9dcd2de4aaca45cec6f, la receta de compilación (FFmpeg-Builds, commit
+0b392d468c422feddf541738819e53fcc5a857c4) y las sumas de verificación. Las DLL están en la carpeta _internal\bin
+de Brinkyo y pueden sustituirse por una versión compatible. Instalador de Windows de brinkyo.com: carpeta modificable. Paquete firmado de
+Microsoft Store (solo lectura): ponga las DLL modificadas en %LOCALAPPDATA%\bridgy\ffmpeg-remplacement\ con un archivo
+ACTIVER.txt (procedimiento y reglas: THIRD_PARTY_NOTICES.txt, apartado 1, incluido con Brinkyo; nunca se aplica al servicio de Windows). La carpeta
+de bibliotecas incluye también las fuentes de las que estas DLL enlazan estáticamente (glib, cairo, pango, pixman,
+pcre2, crates Rust de librsvg, etc.). Fuentes de las bibliotecas enlazadas:
+../../bibliotheques/n8.1.4-fc652537fd/ . Contacto: support@brinkyo.com.

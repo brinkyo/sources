@@ -1,0 +1,81 @@
+Bibliothèques liées au FFmpeg livré avec Brinkyo / libraries linked into the shipped FFmpeg / bibliotecas enlazadas
+FFmpeg fc652537fd46691a7f29c9dcd2de4aaca45cec6f — recette FFmpeg-Builds 0b392d468c422feddf541738819e53fcc5a857c4
+
+bibliothèque | licence | dépôt | révision | archive
+amf | MIT | https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git | 57ee0cfb0e1a08d9041f77435653794c1b012be0 | amf-57ee0cfb0e1a.tar.gz
+chromaprint | LGPL-2.1+ (MIT pour une partie) | https://github.com/acoustid/chromaprint.git | 3b38c100022bdfb49be7797c4828a476f1621d55 | chromaprint-3b38c100022b.tar.gz
+ffnvcodec | MIT | https://github.com/FFmpeg/nv-codec-headers.git | f2053071ea93137255b6dcf42e9b4c9e0965a44e | ffnvcodec-f2053071ea93.tar.gz
+fontconfig | MIT-like | https://gitlab.freedesktop.org/fontconfig/fontconfig.git | bb21be622280981392c0335fc22202fbba46d247 | fontconfig-bb21be622280.tar.gz
+gmp | LGPL-3.0+ ou GPL-2.0+ (double licence : LGPL-3.0 retenue) | https://github.com/BtbN/gmplib.git | f9095918ead819c0a2340232891b5acac24b8085 | gmp-f9095918ead8.tar.gz
+iconv | domaine public (win-iconv) | https://git.savannah.gnu.org/git/libiconv.git | baaba39736e3b498e1597bf0e5e899b1f753fb01 | iconv-baaba39736e3.tar.gz
+lcms2 | MIT | https://github.com/mm2/Little-CMS.git | ed288c301bd85eaabcb9e1ae0f73540c5f129e1e | lcms2-ed288c301bd8.tar.gz
+libaom | BSD-2-Clause + AOM Patent License | https://aomedia.googlesource.com/aom | aac27b8f291ed449fac576bcce0ad0ca189be851 | libaom-aac27b8f291e.tar.gz
+libaribb24 | LGPL-3.0 | https://github.com/nkoriyama/aribb24.git | 5e9be272f96e00f15a2f3c5f8ba7e124862aec38 | libaribb24-5e9be272f96e.tar.gz
+libaribcaption | MIT (a verifier) | https://github.com/xqq/libaribcaption.git | d59c9d6403645dd7e8098b02b887a6723b15259b | libaribcaption-d59c9d640364.tar.gz
+libass | ISC | https://github.com/libass/libass.git | 21b5a54fceff49c126c201d4b51c6445287a5072 | libass-21b5a54fceff.tar.gz
+libbluray | LGPL-2.1+ | https://code.videolan.org/videolan/libbluray.git | 4613535451af402c6d72665e8cd88be1b29c9158 | libbluray-4613535451af.tar.gz
+libdav1d | BSD-2-Clause | https://code.videolan.org/videolan/dav1d.git | 6c7bee685677fd997a431302be4fea8ea4017606 | libdav1d-6c7bee685677.tar.gz
+libfreetype | FreeType License (BSD-like) ou GPL-2.0 : FTL retenue | https://gitlab.freedesktop.org/freetype/freetype.git | dbb00e529e69a2be629a9ef98498e4f9b188aab1 | libfreetype-dbb00e529e69.tar.gz
+libfribidi | LGPL-2.1+ | https://github.com/fribidi/fribidi.git | 15393e4937aa95bcf865d92143735746aeb654fa | libfribidi-15393e4937aa.tar.gz
+libgme | LGPL-2.1+ | https://github.com/libgme/game-music-emu.git | 8238afd9503a59ffcec0e2685584d5ce819ad7c6 | libgme-8238afd9503a.tar.gz
+libharfbuzz | MIT | https://github.com/harfbuzz/harfbuzz.git | 8f1a4e0634a35182e5dd04401edcf57acf5eb12e | libharfbuzz-8f1a4e0634a3.tar.gz
+libjxl | BSD-3-Clause | https://github.com/libjxl/libjxl.git | a14f4e0ff32c07cbd19eae144c850e8bbfee2261 | libjxl-a14f4e0ff32c.tar.gz
+libkvazaar | BSD-3-Clause | https://github.com/ultravideo/kvazaar.git | 96aa3ed05a9a86b422d307b8618c91d12919bc73 | libkvazaar-96aa3ed05a9a.tar.gz
+liblcevc-dec | BSD-3-Clause-Clear + brevets V-Nova (a verifier) | https://github.com/v-novaltd/LCEVCdec.git | e295d8438ba554bc541fb269baa9cbd567b626a8 | liblcevc-dec-e295d8438ba5.tar.gz
+libmp3lame | LGPL-2.0+ | https://svn.code.sf.net/p/lame/svn/trunk/lame | 7153 | libmp3lame-7153.tar.gz
+libopenh264 | BSD-2-Clause (brevets H.264 : licence binaire Cisco hors de cette build) | https://github.com/cisco/openh264.git | 1bca62311e447fd9c39fc93de2c4b96cd5ce971c | libopenh264-1bca62311e44.tar.gz
+libopenjpeg | BSD-2-Clause | https://github.com/uclouvain/openjpeg.git | 8314119b067c0fc77834731168daaebd379fdb12 | libopenjpeg-8314119b067c.tar.gz
+libopenmpt | BSD-3-Clause | https://github.com/OpenMPT/openmpt.git | ad7ba02b3fd1212e65cca02c41476af4368491ce | libopenmpt-ad7ba02b3fd1.tar.gz
+libopus | BSD-3-Clause | https://github.com/xiph/opus.git | f1afc4222aff7c5456d27581ec618ae64158fbe1 | libopus-f1afc4222aff.tar.gz
+libplacebo | LGPL-2.1+ | https://code.videolan.org/videolan/libplacebo.git | e608e5b799b6515af2689fddbbed66ffae7b724c | libplacebo-e608e5b799b6.tar.gz
+librav1e | BSD-2-Clause + Patent | https://github.com/xiph/rav1e.git | 31435de9d76fddd38f6dcc31d4014574cebb2092 | librav1e-31435de9d76f.tar.gz
+librist | BSD-2-Clause (a verifier) | https://code.videolan.org/rist/librist.git | a911bee8904d88beb1ccd3349ff9a3de1cadc1a6 | librist-a911bee8904d.tar.gz
+librsvg | LGPL-2.1+ (composants Rust MIT / Apache-2.0 lies statiquement) | https://github.com/GNOME/librsvg.git | a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e | librsvg-a6ab2529560d.tar.gz
+libshaderc | Apache-2.0 | https://github.com/google/shaderc.git | 05814952134d09f8b54ae925afe578fc341cf6c1 | libshaderc-05814952134d.tar.gz
+libsnappy | BSD-3-Clause | https://github.com/google/snappy.git | 946606459314e55d029c85f9a8c46f8809467f0f | libsnappy-946606459314.tar.gz
+libsoxr | LGPL-2.1+ | https://git.code.sf.net/p/soxr/code | 945b592b70470e29f917f4de89b4281fbbd540c0 | libsoxr-945b592b7047.tar.gz
+libsrt | MPL-2.0 | https://github.com/Haivision/srt.git | 23af65f7dafb0f65b80312b859f80aeece557924 | libsrt-23af65f7dafb.tar.gz
+libssh | LGPL-2.1 | https://gitlab.com/libssh/libssh-mirror.git | 5138d46fd3b844d525b05938bf55a6d0d924c8d2 | libssh-5138d46fd3b8.tar.gz
+libsvtav1 | BSD-3-Clause-Clear + AOM Patent License | https://github.com/AOMediaCodec/SVT-AV1.git | 5fdf6b2f373bd96256bb6b45f892077b1b4431d9 | libsvtav1-5fdf6b2f373b.tar.gz
+libtheora | BSD-3-Clause | https://github.com/xiph/theora.git | 28fd5ec77f0ad0e07a371cef1047828116f6bd8a | libtheora-28fd5ec77f0a.tar.gz
+libtwolame | LGPL-2.1+ | https://github.com/njh/twolame.git | 6fced852d4d5cfad58cf9dbe3ea619b08e87d398 | libtwolame-6fced852d4d5.tar.gz
+libuavs3d | BSD-2-Clause | https://github.com/uavs3/uavs3d.git | 0e20d2c291853f196c68922a264bcd8471d75b68 | libuavs3d-0e20d2c29185.tar.gz
+libvmaf | BSD-2-Clause + Patent | https://github.com/Netflix/vmaf.git | cf677baaa039723876fff8c2677164f25102e684 | libvmaf-cf677baaa039.tar.gz
+libvorbis | BSD-3-Clause | https://github.com/xiph/vorbis.git | 1b75110b5a2754ba1931d82dd83cb822b266a21d | libvorbis-1b75110b5a27.tar.gz
+libvpl | MIT | https://github.com/intel/libvpl.git | 412c5cffe3022d5ebb8a955c3b30afe7bd2e3929 | libvpl-412c5cffe302.tar.gz
+libvpx | BSD-3-Clause | https://chromium.googlesource.com/webm/libvpx | 7e000a41a7727d5b9477dbbe5727431560d6a16c | libvpx-7e000a41a772.tar.gz
+libvvenc | BSD-3-Clause-Clear + patent | https://github.com/fraunhoferhhi/vvenc.git | 7804c92e133983e5d81c88d0ae642201d73ee457 | libvvenc-7804c92e1339.tar.gz
+libwebp | BSD-3-Clause | https://chromium.googlesource.com/webm/libwebp | 67b8354c37d21f36d6d5cdd027ca0bcf94d3243d | libwebp-67b8354c37d2.tar.gz
+libxml2 | MIT | https://github.com/GNOME/libxml2.git | 21c8223ac091b81d5914c52eb20b1b063e29cb92 | libxml2-21c8223ac091.tar.gz
+libzimg | WTFPL-2.0 | https://github.com/sekrit-twc/zimg.git | 67e0603271c080e22c8429856dd4a8a56587e61e | libzimg-67e0603271c0.tar.gz
+libzmq | LGPL-3.0 + exception statique | https://github.com/zeromq/libzmq.git | 46493370217ac135246617fa2f6ac819d8b61bfc | libzmq-46493370217a.tar.gz
+lv2 | ISC | https://github.com/lv2/lv2.git | 3c57dae600a5ad8d05acd53ee3490f7d91cb7be6 | lv2-3c57dae600a5.tar.gz
+openal | LGPL-2.0+ | https://github.com/kcat/openal-soft.git | 0609c8df5848040a13d67d790ac65ed95fad265f | openal-0609c8df5848.tar.gz
+opencl | Khronos (Apache-2.0) | https://github.com/KhronosGroup/OpenCL-Headers.git | 82f60316cc142e7b21dc1d8983b26de18858fbd9 | opencl-82f60316cc14.tar.gz
+schannel | systeme Windows |  | (composant système Windows : aucune source à fournir) | —
+vulkan | Apache-2.0 / MIT | https://github.com/BtbN/Vulkan-Shim-Loader.git | 65b3936528cd92eb4ea3de485d03f858a3850484 | vulkan-65b3936528cd.tar.gz
+zlib | zlib | https://github.com/madler/zlib.git | 99623ef7097352da7993ba614161fd6a311e046e | zlib-99623ef70973.tar.gz
+libopencore-amrnb | Apache-2.0 | https://git.code.sf.net/p/opencore-amr/code | 7dba8c32238418ce0b316a852b2224df586ca896 | libopencore-amrnb-7dba8c322384.tar.gz
+libopencore-amrwb | Apache-2.0 | https://git.code.sf.net/p/opencore-amr/code | 7dba8c32238418ce0b316a852b2224df586ca896 | libopencore-amrwb-7dba8c322384.tar.gz
+lzma | domaine public / 0BSD (xz) | https://github.com/tukaani-project/xz.git | f54febc540607b3bdee0a0e6793355df2a7e9f61 | lzma-f54febc54060.tar.gz
+sdl2 | zlib (ffplay seulement) | https://github.com/libsdl-org/SDL.git | fe30456e94e89ef2cab50172121bffb7f7f50830 | sdl2-fe30456e94e8.tar.gz
+liboapv | a qualifier | https://github.com/AcademySoftwareFoundation/openapv.git | 3f0291391dbb1fbc27229b2543aad4ce778b0d72 | liboapv-3f0291391dbb.tar.gz
+glib | LGPL-2.1+ | https://github.com/GNOME/glib.git | 5cf924587ed152260d85c6ca8733546bcad5ee42 | glib-5cf924587ed1.tar.gz
+cairo | LGPL-2.1 ou MPL-1.1 (au choix : LGPL-2.1) | https://gitlab.freedesktop.org/cairo/cairo.git | 07adef44b00a9765e9bdb92c4e6f3772debc83c2 | cairo-07adef44b00a.tar.gz
+pango | LGPL-2.1+ | https://github.com/GNOME/pango.git | 6bd640fdbdfe4d751cc17e0fff25caa6a372d303 | pango-6bd640fdbdfe.tar.gz
+pixman | MIT | https://gitlab.freedesktop.org/pixman/pixman.git | b88b92e512a33a222e08352e87ff90a57d33c7b5 | pixman-b88b92e512a3.tar.gz
+pcre2 | BSD-3-Clause (avec exception de liaison PCRE2) | https://github.com/PCRE2Project/pcre2.git | 49d26bca00694ae940adde6d8bd056d8bfc168fa | pcre2-49d26bca0069.tar.gz
+libffi | MIT | https://github.com/libffi/libffi.git | de7afe7aa9e8ab7ac36429428a7222caae1e7988 | libffi-de7afe7aa9e8.tar.gz
+zstd | BSD-3-Clause ou GPL-2.0 (BSD retenue) | https://github.com/facebook/zstd.git | de6359d7ea2949afa1407ed2fc2423777ebf1e23 | zstd-de6359d7ea29.tar.gz
+libpng | libpng-2.0 (permissive) | https://github.com/glennrp/libpng.git | 5408ee7a2e56555cc4b0acc4051ae241fee38cf3 | libpng-5408ee7a2e56.tar.gz
+brotli | MIT | https://github.com/google/brotli.git | 3dce8720b74194027c7b4cf42dee5bd159786df5 | brotli-3dce8720b741.tar.gz
+libogg | BSD-3-Clause | https://github.com/xiph/ogg.git | 06a5e0262cdc28aa4ae6797627a783b5010440f0 | libogg-06a5e0262cdc.tar.gz
+libudfread | LGPL-2.1+ | https://code.videolan.org/videolan/libudfread.git | b0bc6957e7e07d5f35391f210596d9eb71cffdd9 | libudfread-b0bc6957e7e0.tar.gz
+openssl | Apache-2.0 | https://github.com/openssl/openssl.git | c8bd5a57108599ac650bbae77fcabe3109dab2e8 | openssl-c8bd5a571085.tar.gz
+libunibreak | zlib | https://github.com/adah1972/libunibreak.git | ff24f284a567a006c183b3507b6c650d6ec68b94 | libunibreak-ff24f284a567.tar.gz
+mingw | ZPL-2.1 / domaine public (runtime mingw-w64) | https://git.code.sf.net/p/mingw-w64/mingw-w64.git | 41eb042358a52011b35350392130dcdc94a8ead8 | mingw-41eb042358a5.tar.gz
+xxhash | BSD-2-Clause (bibliotheque) | https://github.com/Cyan4973/xxHash.git | 2ec67caeb18ec15ae60c0853174331089acddfc0 | xxhash-2ec67caeb18e.tar.gz
+vapoursynth | LGPL-2.1+ (en-tetes de compilation) | https://github.com/vapoursynth/vapoursynth.git | e0fadcc1c8977e99b11ce2e478996a867a939874 | vapoursynth-e0fadcc1c897.tar.gz
+gnulib | GPL-3.0+ / LGPL-2.1+ selon fichier (sous-module de libiconv) | https://git.savannah.gnu.org/git/gnulib.git | f9e4c24e9bf3f878a11505a8d06bec965f0fca02 | gnulib-f9e4c24e9bf3.tar.gz
+opencl-icd-loader | Apache-2.0 | https://github.com/KhronosGroup/OpenCL-ICD-Loader.git | d0be526adb156de7f701024acc811182c984d4c5 | opencl-icd-loader-d0be526adb15.tar.gz
+librsvg-crates-cargo | MIT / Apache-2.0 / MPL-2.0 / autres, selon chaque crate (voir chaque .crate) | https://static.crates.io (registre officiel crates.io ; Cargo.lock de librsvg) | a6ab2529560de5e17551a9ca3ed9e8a9b9bc9a2e | librsvg-crates-cargo-a6ab2529560d.tar.gz
