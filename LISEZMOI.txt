@@ -3,19 +3,20 @@ Sources correspondantes livrées avec Brinkyo / corresponding source / fuentes c
 
 FR — Ce dossier unique contient le code source correspondant aux bibliothèques LGPL livrées avec Brinkyo (DB CONSULTIA) :
 FFmpeg (sources/ffmpeg), les bibliothèques liées à ce build (sources/bibliotheques) et Qt / Qt for Python 6.11.2
-(sources/qt) et zeroconf (sources/python). Chaque sous-dossier a son SHA256SUMS ; le SHA256SUMS de la racine couvre les pièces de la racine et ces
-quatre fichiers. Remplacement des bibliothèques par l'utilisateur : THIRD_PARTY_NOTICES.txt (dans l'application) et
+(sources/qt), zeroconf (sources/python) et, sous MPL 2.0, ZeroMQ (sources/zeromq : libzmq 4.3.5 et pyzmq 27.2.0). Chaque sous-dossier a
+son SHA256SUMS ; le SHA256SUMS de la racine couvre les pièces de la racine et ces cinq fichiers. Remplacement des bibliothèques par l'utilisateur : THIRD_PARTY_NOTICES.txt (dans l'application) et
 https://telechargement.brinkyo.com/. Contact : support@brinkyo.com — gratuit, au moins trois ans après la dernière
 distribution de la version concernée.
 
 EN — This single folder holds the corresponding source code of the LGPL libraries shipped with Brinkyo (DB CONSULTIA):
 FFmpeg (sources/ffmpeg), the libraries linked into that build (sources/bibliotheques) and Qt / Qt for Python 6.11.2
-(sources/qt) and zeroconf (sources/python). Each subfolder has its own SHA256SUMS; the root SHA256SUMS covers the root files and those four files.
+(sources/qt), zeroconf (sources/python) and, under the MPL 2.0, ZeroMQ (sources/zeromq: libzmq 4.3.5 and pyzmq 27.2.0). Each subfolder has
+its own SHA256SUMS; the root SHA256SUMS covers the root files and those five files.
 How to replace the libraries: THIRD_PARTY_NOTICES.txt (inside the application). Contact: support@brinkyo.com — free of
 charge, for at least three years after the last distribution of the version concerned.
 
 ES — Esta carpeta única contiene el código fuente correspondiente a las bibliotecas LGPL incluidas con Brinkyo (DB
 CONSULTIA): FFmpeg (sources/ffmpeg), las bibliotecas enlazadas en esa compilación (sources/bibliotheques) y Qt / Qt for
-Python 6.11.2 (sources/qt) y zeroconf (sources/python). Cada subcarpeta tiene su SHA256SUMS; el SHA256SUMS de la raíz cubre los archivos de la raíz y
-esos cuatro archivos. Cómo sustituir las bibliotecas: THIRD_PARTY_NOTICES.txt (dentro de la aplicación). Contacto:
+Python 6.11.2 (sources/qt), zeroconf (sources/python) y, bajo la MPL 2.0, ZeroMQ (sources/zeromq: libzmq 4.3.5 y pyzmq 27.2.0). Cada
+subcarpeta tiene su SHA256SUMS; el SHA256SUMS de la raíz cubre los archivos de la raíz y esos cinco archivos. Cómo sustituir las bibliotecas: THIRD_PARTY_NOTICES.txt (dentro de la aplicación). Contacto:
 support@brinkyo.com — gratuito, durante al menos tres años desde la última distribución de la versión concernida.

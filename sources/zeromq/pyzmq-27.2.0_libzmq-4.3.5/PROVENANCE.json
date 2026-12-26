@@ -1,0 +1,44 @@
+{
+ "editeur": "DB CONSULTIA — Brinkyo",
+ "contact": "support@brinkyo.com",
+ "produit": "Brinkyo pour Windows 1.0.0.0 (MSIX)",
+ "telecharge_et_verifie_le": "2026-12-26",
+ "preuve_de_version": {
+  "fichier_livre": "_internal/zmq/backend/cython/_zmq.pyd",
+  "sha256": "5dffb9160eec6def01eb2f3922e927e054f483062927f3cb1a6968d96a90f5ad",
+  "identique_a": "pyzmq-27.2.0-cp312-abi3-win_amd64.whl (PyPI), zmq/backend/cython/_zmq.pyd",
+  "configuration_pyzmq": "CMakeLists.txt : PYZMQ_LIBZMQ_VERSION=4.3.5, PYZMQ_LIBSODIUM_VERSION=1.0.22-stable ; Windows : ZMQ_PREFIX=bundled (liaison statique, aucune DLL séparée)"
+ },
+ "fichiers": [
+  {
+   "nom": "zeromq-4.3.5.tar.gz",
+   "composant": "libzmq 4.3.5",
+   "licence": "MPL-2.0",
+   "octets": 2530237,
+   "sha256": "6653ef5910f17954861fe72332e68b03ca6e4d9c7160eb3a8de5a5a913bfab43",
+   "origine": "https://github.com/zeromq/libzmq/releases/download/v4.3.5/zeromq-4.3.5.tar.gz",
+   "recoupements": [
+    "SHA1SUMS et MD5SUMS de la publication GitHub v4.3.5 (conformes)",
+    "empreinte SHA-256 de la formule Homebrew zeromq 4.3.5 (identique)"
+   ]
+  },
+  {
+   "nom": "pyzmq-27.2.0.tar.gz",
+   "composant": "pyzmq 27.2.0",
+   "licence": "BSD-3-Clause",
+   "octets": 292316,
+   "sha256": "54d4259d1bfae24ecdb5ca79f7acc2eac6c286a02d6a0ae617797cb45f0726d3",
+   "origine": "https://files.pythonhosted.org/packages/e7/8d/5b3d5631c2f4b4b8862f64cd0c9eb777b5710eeb5125b4be8dd0a200a4c0/pyzmq-27.2.0.tar.gz",
+   "recoupements": [
+    "empreinte publiée par PyPI (identique)"
+   ]
+  }
+ ],
+ "libsodium": {
+  "version_integree": "1.0.22-stable (selon pyzmq 27.2.0)",
+  "licence": "ISC",
+  "obligation": "conserver l'avis de copyright et d'autorisation dans toutes les copies : texte livré dans Brinkyo (libsodium-LICENSE-ISC.txt), identique à celui de la distribution pyzmq ; la licence ISC n'impose aucune mise à disposition du code source",
+  "usage_par_brinkyo": "aucun (socket REQ locale 127.0.0.1 vers FFmpeg, sans chiffrement CURVE)"
+ },
+ "modifications_par_brinkyo": "aucune"
+}

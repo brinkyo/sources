@@ -1,0 +1,32 @@
+ZeroMQ (libzmq 4.3.5, pyzmq 27.2.0) livré avec Brinkyo — source correspondante / corresponding source / fuente correspondiente
+==========================================================================================================================
+
+FR — Brinkyo pour Windows 1.0.0.0 (DB CONSULTIA) contient l'extension compilée zmq/backend/cython/_zmq.pyd, identique octet pour
+octet à celle de la roue officielle pyzmq 27.2.0 (PyPI). Elle intègre libzmq 4.3.5 (Mozilla Public License 2.0) et libsodium
+(licence ISC). Ce dossier contient, sans modification : la source de libzmq 4.3.5 (zeromq-4.3.5.tar.gz, publication officielle
+GitHub), la source de pyzmq 27.2.0 (pyzmq-27.2.0.tar.gz, PyPI), les trois textes de licence et PROVENANCE.json (adresses
+d'origine, tailles, empreintes, recoupements). Les empreintes SHA-256 figurent dans SHA256SUMS. libsodium est sous licence ISC,
+qui n'exige pas la fourniture du code source ; son avis de licence est livré avec Brinkyo et reproduit ici. Brinkyo n'utilise
+pas les fonctions de chiffrement de libsodium. Disponible gratuitement au moins trois ans après la dernière distribution de
+cette version. Contact : support@brinkyo.com.
+
+EN — Brinkyo for Windows 1.0.0.0 (DB CONSULTIA) contains the compiled extension zmq/backend/cython/_zmq.pyd, byte-for-byte
+identical to the one in the official pyzmq 27.2.0 wheel (PyPI). It embeds libzmq 4.3.5 (Mozilla Public License 2.0) and libsodium
+(ISC license). This folder holds, unmodified: the libzmq 4.3.5 source (zeromq-4.3.5.tar.gz, official GitHub release), the pyzmq
+27.2.0 source (pyzmq-27.2.0.tar.gz, PyPI), the three license texts and PROVENANCE.json (origin URLs, sizes, checksums,
+cross-checks). SHA-256 checksums are in SHA256SUMS. libsodium is under the ISC license, which does not require source code to be
+provided; its license notice ships with Brinkyo and is reproduced here. Brinkyo does not use libsodium's cryptographic functions.
+Available free of charge for at least three years after the last distribution of this version. Contact: support@brinkyo.com.
+
+ES — Brinkyo para Windows 1.0.0.0 (DB CONSULTIA) contiene la extensión compilada zmq/backend/cython/_zmq.pyd, idéntica byte a byte
+a la de la rueda oficial pyzmq 27.2.0 (PyPI). Integra libzmq 4.3.5 (Mozilla Public License 2.0) y libsodium (licencia ISC). Esta
+carpeta contiene, sin modificaciones: la fuente de libzmq 4.3.5 (zeromq-4.3.5.tar.gz, publicación oficial de GitHub), la fuente
+de pyzmq 27.2.0 (pyzmq-27.2.0.tar.gz, PyPI), los tres textos de licencia y PROVENANCE.json (direcciones de origen, tamaños, sumas
+de verificación, comprobaciones cruzadas). Las sumas SHA-256 figuran en SHA256SUMS. libsodium está bajo la licencia ISC, que no
+exige facilitar el código fuente; su aviso de licencia se incluye con Brinkyo y se reproduce aquí. Brinkyo no utiliza las
+funciones criptográficas de libsodium. Disponible gratuitamente durante al menos tres años desde la última distribución de esta
+versión. Contacto: support@brinkyo.com.
+
+Brinkyo n'est un produit ni du projet ZeroMQ, ni des auteurs de pyzmq ou de libsodium. / Brinkyo is not a product of the ZeroMQ
+project, nor of the authors of pyzmq or libsodium. / Brinkyo no es un producto del proyecto ZeroMQ ni de los autores de pyzmq o
+libsodium.

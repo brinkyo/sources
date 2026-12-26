@@ -41,8 +41,18 @@
    "somme_sha256": "sources/python/zeroconf-0.150.0/SHA256SUMS",
    "empreinte_des_sommes": "dccc5f1fd7943a0687db144b947b685f4ebaeb93dbc1419c69312ecfbb53cc91",
    "page": "sources/python/zeroconf-0.150.0/LISEZMOI.txt"
+  },
+  {
+   "dossier": "sources/zeromq/pyzmq-27.2.0_libzmq-4.3.5",
+   "titre": "ZeroMQ : libzmq 4.3.5 et pyzmq 27.2.0 — sources correspondantes (libsodium : avis ISC)",
+   "licence": "MPL 2.0 (libzmq) ; BSD 3 clauses (pyzmq) ; ISC (libsodium, avis seul)",
+   "fichiers": 9,
+   "octets": 2848502,
+   "somme_sha256": "sources/zeromq/pyzmq-27.2.0_libzmq-4.3.5/SHA256SUMS",
+   "empreinte_des_sommes": "cd451cfd705290403b02b5c9f26c54f11d77754850be092f56868ef274d6ab20",
+   "page": "sources/zeromq/pyzmq-27.2.0_libzmq-4.3.5/LISEZMOI.txt"
   }
  ],
- "total_fichiers": 153,
- "total_octets": 1567088936
+ "total_fichiers": 162,
+ "total_octets": 1569937438
 }
