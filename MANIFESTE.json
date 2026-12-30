@@ -51,8 +51,18 @@
    "somme_sha256": "sources/zeromq/pyzmq-27.2.0_libzmq-4.3.5/SHA256SUMS",
    "empreinte_des_sommes": "cd451cfd705290403b02b5c9f26c54f11d77754850be092f56868ef274d6ab20",
    "page": "sources/zeromq/pyzmq-27.2.0_libzmq-4.3.5/LISEZMOI.txt"
+  },
+  {
+   "dossier": "sources/ffmpeg/n8.1.4-fc652537fd-brinkyo2",
+   "titre": "FFmpeg n8.1.4 réduit pour Brinkyo 1.0.2 — sources, bibliothèques liées et recette",
+   "licence": "GNU LGPL v3",
+   "fichiers": 22,
+   "octets": 57008264,
+   "somme_sha256": "sources/ffmpeg/n8.1.4-fc652537fd-brinkyo2/SHA256SUMS",
+   "empreinte_des_sommes": "e20575e1bec5eff39ab978e27a5655178df869fd759aa4651277824bf0eb09e2",
+   "page": "sources/ffmpeg/n8.1.4-fc652537fd-brinkyo2/LISEZMOI.txt"
   }
  ],
- "total_fichiers": 162,
- "total_octets": 1569937438
+ "total_fichiers": 184,
+ "total_octets": 1626945702
 }

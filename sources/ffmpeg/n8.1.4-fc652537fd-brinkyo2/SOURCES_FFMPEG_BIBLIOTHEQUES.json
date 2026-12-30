@@ -1,0 +1,95 @@
+{
+ "recette_commit": "0b392d468c422feddf541738819e53fcc5a857c4",
+ "ffmpeg_commit": "fc652537fd46691a7f29c9dcd2de4aaca45cec6f",
+ "build": "brinkyo-20261230 (reduite)",
+ "scripts": [
+  {
+   "script": "10-mingw-std-threads.sh",
+   "repo": "https://github.com/meganz/mingw-std-threads.git",
+   "commit": "c931bac289dd431f1dd30fc4a5d1a7be36668073",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "10-mingw.sh",
+   "repo": "https://git.code.sf.net/p/mingw-w64/mingw-w64.git",
+   "commit": "41eb042358a52011b35350392130dcdc94a8ead8",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "20-libiconv.sh",
+   "repo": "https://git.savannah.gnu.org/git/libiconv.git",
+   "commit": "baaba39736e3b498e1597bf0e5e899b1f753fb01",
+   "tag": "",
+   "mirror": "git://git.git.savannah.gnu.org/libiconv.git",
+   "hg": ""
+  },
+  {
+   "script": "20-zlib.sh",
+   "repo": "https://github.com/madler/zlib.git",
+   "commit": "99623ef7097352da7993ba614161fd6a311e046e",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-amf.sh",
+   "repo": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+   "commit": "57ee0cfb0e1a08d9041f77435653794c1b012be0",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-ffnvcodec.sh",
+   "repo": "https://github.com/FFmpeg/nv-codec-headers.git",
+   "commit": "f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-libmp3lame.sh",
+   "repo": "https://svn.code.sf.net/p/lame/svn/trunk/lame",
+   "commit": "",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-libopus.sh",
+   "repo": "https://github.com/xiph/opus.git",
+   "commit": "f1afc4222aff7c5456d27581ec618ae64158fbe1",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-libvpx.sh",
+   "repo": "https://chromium.googlesource.com/webm/libvpx",
+   "commit": "7e000a41a7727d5b9477dbbe5727431560d6a16c",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-libzmq.sh",
+   "repo": "https://github.com/zeromq/libzmq.git",
+   "commit": "46493370217ac135246617fa2f6ac819d8b61bfc",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  },
+  {
+   "script": "50-onevpl.sh",
+   "repo": "https://github.com/intel/libvpl.git",
+   "commit": "412c5cffe3022d5ebb8a955c3b30afe7bd2e3929",
+   "tag": "",
+   "mirror": "",
+   "hg": ""
+  }
+ ]
+}

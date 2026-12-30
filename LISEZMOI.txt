@@ -20,3 +20,6 @@ CONSULTIA): FFmpeg (sources/ffmpeg), las bibliotecas enlazadas en esa compilaci�
 Python 6.11.2 (sources/qt), zeroconf (sources/python) y, bajo la MPL 2.0, ZeroMQ (sources/zeromq: libzmq 4.3.5 y pyzmq 27.2.0). Cada
 subcarpeta tiene su SHA256SUMS; el SHA256SUMS de la raíz cubre los archivos de la raíz y esos cinco archivos. Cómo sustituir las bibliotecas: THIRD_PARTY_NOTICES.txt (dentro de la aplicación). Contacto:
 support@brinkyo.com — gratuito, durante al menos tres años desde la última distribución de la versión concernida.
+
+Brinkyo 1.0.2 : sources/ffmpeg/n8.1.4-fc652537fd-brinkyo2 (FFmpeg et ses bibliothèques liées / FFmpeg and its linked libraries /
+FFmpeg y sus bibliotecas enlazadas). Brinkyo 1.0.0 : sources/ffmpeg/n8.1.4-fc652537fd.

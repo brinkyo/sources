@@ -1,0 +1,50 @@
+FFMPEG - INFORMATIONS DE BUILD (correspondance source / binaire)
+================================================================
+
+Ce fichier documente EXACTEMENT le binaire FFmpeg livre avec Brinkyo, afin que le code source correspondant
+puisse etre identifie sans ambiguite, comme l'exige la LGPL v3. Remplace la build publique BtbN du 20/12/2026 :
+meme commit de FFmpeg, meme recette, mais seulement les composants que Brinkyo emploie (30/12/2026).
+
+--- Version ------------------------------------------------------------
+
+ffmpeg version n8.1.4-43-gfc652537fd-brinkyo-20261230 Copyright (c) 2000-2026 the FFmpeg developers
+
+--- Provenance de la build ----------------------------------------------
+
+Construite par          : DB CONSULTIA pour Brinkyo, le 30/12/2026, avec la recette publique FFmpeg-Builds (BtbN)
+Image de compilation    : ghcr.io/btbn/ffmpeg-builds/base-win64
+  SHA-256               : 4e953757f189eca1bd70a29831af35a0d7b6f5c783939179fabafff64ea82f0d
+Scripts de Brinkyo      : construire_ffmpeg_brinkyo.sh, configurer.sh (fournis avec les sources)
+Fichiers livres         : ffmpeg.exe et les 7 DLL, empreintes ci-dessous
+
+  avcodec-62.dll     SHA-256 : 745c6c0f605744188775a51acefdafb1de4bb224a150be5703117f1fcb800906
+  avdevice-62.dll    SHA-256 : 8e9dbf5c68d0efa1cdb2e57d1287fd1b8f4467dd6a0a0e865c6d6d9be794e2bd
+  avfilter-11.dll    SHA-256 : c14d18fc54e51cee4348ba4565025b471256536fdd3a3280a21d3a6815e4c3ef
+  avformat-62.dll    SHA-256 : e3013c6f3bfd9d2dc17fc45fdcc92941d0e59a36851ab7ce7edf87084ac11942
+  avutil-60.dll      SHA-256 : 87ed79e959617f763aa7c68c2ec60af39c48080f5443971391710ebd327607bd
+  ffmpeg.exe         SHA-256 : f93964feb58471cbc116d6d89f26c96bf1e3ae0e3a4cb0a47eb3bbc372dac1ad
+  swresample-6.dll   SHA-256 : 5e70393a4702abce8bf6def4064327b8c49a6abc0481a4fcef6892c35124f4fc
+  swscale-9.dll      SHA-256 : d842a9adc04604acad7f41c43f8565b2a152bba47ced9aaa0e05fe89c79214cb
+
+Aucun encodeur ni decodeur AAC, HEVC, VVC, AC-3, E-AC-3 ou AMR ; aucun encodeur ni decodeur H.264 propre : l'encodage H.264
+est demande a Windows (Media Foundation) ou au pilote de la carte graphique (AMD, Intel, NVIDIA).
+
+--- Sources exactes -----------------------------------------------------
+
+Emplacement : https://telechargement.brinkyo.com/sources/ffmpeg/n8.1.4-fc652537fd-brinkyo2/
+
+FFmpeg (commit amont complet) : fc652537fd46691a7f29c9dcd2de4aaca45cec6f
+  Depot : https://github.com/FFmpeg/FFmpeg  (miroir officiel de https://git.ffmpeg.org/ffmpeg.git)
+  Archive : ffmpeg-n8.1.4-fc652537fd-source.tar.gz (16 986 708 octets)
+  SHA-256                        : b16bb2c2a0affb8d50051d928d151b2879312e13a81f8fa3943b48fffdfcc56c
+Recette de build (FFmpeg-Builds) : 0b392d468c422feddf541738819e53fcc5a857c4 (14/12/2026)
+  Archive : ffmpeg-builds-recette-0b392d46.tar.gz (128 573 octets)
+  SHA-256                        : 5e8636cc19ce71e1c162d25173250302a458b9ea6d0a919836f70da569340540
+Bibliotheques liees (mingw-std-threads, mingw-w64, libiconv, zlib, amf, nv-codec-headers, lame, opus, libvpx, libzmq, libvpl) :
+  une archive par bibliotheque, au commit exact de SOURCES_FFMPEG_BIBLIOTHEQUES.json ; empreintes dans SHA256SUMS.
+
+--- Ligne configure exacte -----------------------------------------------
+
+configuration: --prefix=/ff/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-version3 --disable-debug --enable-shared --disable-static --disable-doc --disable-ffplay --disable-ffprobe --disable-autodetect --disable-everything --enable-w32threads --enable-d3d11va --enable-dxva2 --enable-mediafoundation --enable-zlib --enable-amf --enable-ffnvcodec --enable-nvenc --enable-libvpl --enable-libmp3lame --enable-libopus --enable-libvpx --enable-libzmq --enable-encoder='h264_nvenc,h264_qsv,h264_amf,h264_mf,libmp3lame,libopus,libvpx_vp8,rawvideo,wrapped_avframe,pcm_s16le,pcm_f32le,pcm_alaw,pcm_mulaw,adpcm_g722' --enable-decoder='rawvideo,wrapped_avframe,bmp,mjpeg,mp3,mp3float,libopus,libvpx_vp8,pcm_u8,pcm_s16le,pcm_s24le,pcm_s32le,pcm_f32le,pcm_alaw,pcm_mulaw,adpcm_g722' --enable-muxer='matroska,mp4,mov,hls,mpegts,ogg,null,rawvideo,framecrc,pcm_s16le,pcm_f32le' --enable-demuxer='matroska,mov,concat,rawvideo,pcm_s16le,pcm_f32le' --enable-filter='ddagrab,gfxcapture,hwdownload,hwupload,format,aformat,scale,color,testsrc2,sine,anullsrc,setpts,asetpts,fps,drawbox,streamselect,zmq,aresample,null,anull,split,overlay,pad,crop,trim,atrim,setsar,settb,select' --enable-parser='h264,mpegaudio,opus,vp8' --enable-bsf='h264_mp4toannexb,extract_extradata,null' --enable-protocol='file,pipe,tcp' --enable-indev='lavfi,gdigrab,dshow' --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=brinkyo-20261230
+
+libzvbi : ABSENTE ; aucune option --enable-gpl, --enable-nonfree, --enable-libx264, --enable-libx265.
